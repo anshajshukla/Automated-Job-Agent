@@ -1,19 +1,6 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-64,Maybe,Software Developer,Intuit Initiave,"KA, India",jobspy:indeed,₹3.8–16.2 LPA,0,"Machine learning, REST, SQL","Angular, Azure, C#/.NET, JavaScript, React",https://in.indeed.com/viewjob?jk=b4d82a7ab1b455b5,2026-11-29,1560ba2e036f534b
-63,Maybe,Java Full Stack Developer,Persistent Systems,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Java,,https://www.linkedin.com/jobs/view/4495390465,2026-11-28,a88985919709803e
-55,Maybe,Associate AI Engineer,ArkOne,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4494276307,2026-11-29,8579d011868ba040
-54,Maybe,Software Engineer I - Devops,svb,"Bangalore, India",ats:Workday,,,,,https://svb.wd5.myworkdayjobs.com/firstcitizensindia/job/Bangalore-India/Software-Engineer-I---Devops_25006,2026-11-28,7fb30da13d0aae22
-44,,Agentic AI Developer,Capgemini Engineering,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Agents,,https://www.linkedin.com/jobs/view/4496056850,2026-11-29,a5dc6a1554e84626
-29,,"Growth Engineer, Open Source",signoz,India,ats:Ashby,,,,,https://jobs.ashbyhq.com/signoz/19c0a105-ac7d-445c-bc31-0af3294c694d,2026-11-28,c4c827a7128ca24c
-24,,Artificial Intelligence Engineer,Simpliigence,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4494281184,2026-11-29,577905777c95e57d
-22,,"Associate, Procurement Operations",taketwo,"Bangalore, Karnataka, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/taketwo/jobs/8366379,2026-11-28,c9b0a17cdf1fea03
-21,, Deployment engineer,orioninnovation,India,ats:Greenhouse,,,,,https://www.orioninc.com/careers/job/?gh_jid=4732227006,2026-11-28,39941099e7e34f82
-21,,Finance - SPV Controllership - Associate,stage,Gurugram,ats:Greenhouse,,,,,https://www.kkr.com/careers/career-opportunities/post?gh_jid=6272347004,2026-11-28,e81c33a3b99e2afb
-19,,Renewals Analyst,starrez,India - Hybrid,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/starrez/jobs/5247802008,2026-11-28,c02367daae1dec25
-17,,"Associate, Business Operations",razorpaysoftwareprivatelimited,Bengaluru,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757678005,2026-11-28,538bd82e928e63e6
-14,,"Trainee, Implementation",syndigo,"Bengaluru, Karnataka, India",ats:Greenhouse,,,,,https://syndigo.com/open-positions/?gh_jid=6256294004,2026-11-28,0ec0e17effe042df
-14,,Conversion Specialist,bydeluxe,IN-KA-Bangalore,ats:Workday,,,,,https://bydeluxe.wd5.myworkdayjobs.com/deluxe_external/job/IN-KA-Bangalore/Conversion-Specialist_R0016379,2026-11-28,358426782757fdda
-13,,Tech Guide-Advice Supp IND,ameriprise,"Gurugram, Haryana, India",ats:Workday,,,,,https://ameriprise.wd5.myworkdayjobs.com/ameriprise/job/Gurugram-Haryana-India/Tech-Guide-Advice-Supp-IND_R26_4621,2026-11-28,2734eb8f53df15c8
-13,,Company Secretary,mksinst,India Manesar,ats:Workday,,,,,https://mksinst.wd1.myworkdayjobs.com/mkscareersemea/job/India-Manesar/Company-Secretary_R24408,2026-11-28,cd46dbccf51be5cf
-13,,Quality Control Specialist,bydeluxe,IN-KA-Bangalore,ats:Workday,,,,,https://bydeluxe.wd5.myworkdayjobs.com/deluxe_external/job/IN-KA-Bangalore/Quality-Control-Specialist_R0016254,2026-11-28,65996109c5d23241
-9,,ServiceNow Business System Analyst,purestorage,"Bangalore, India",ats:Greenhouse,,,,ServiceNow,https://job-boards.greenhouse.io/purestorage/jobs/8418629,2026-11-28,f4d93a145a30452a
+64,Maybe,ML & LLM Ops Software Engineer,Flexiple,"Bengaluru, Karnataka, India",jobspy:linkedin,,,"LLM, Machine learning, NLP",,https://www.linkedin.com/jobs/view/4496303036,2026-11-29,6b4c327bb970025a
+53,Maybe,AI Developer Associate,RC GROUPS AI,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4494280552,2026-11-29,dc0e78af96e3b66a
+24,,"Robotics Engineer (Universal Robots, Bangalore - India)",Universal Robots,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4413607111,2026-11-29,8cc5b81dfa6f2024
+24,,Artificial Intelligence Engineer,Johnson & Johnson,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4495619228,2026-11-29,74bbdc450e5331a6
+20,,Design Engineer - Aerospace and Defense,Pexrise Solutions,"Bengaluru, India",jobspy:naukri,,2,,,https://www.naukri.com/job-listings-design-engineer-aerospace-and-defense-pexrise-solutions-bengaluru-2-to-6-years-291126003760,2026-11-29,b84df50c81ee8b89
