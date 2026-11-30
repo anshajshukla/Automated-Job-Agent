@@ -1,6 +1,50 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-64,Maybe,ML & LLM Ops Software Engineer,Flexiple,"Bengaluru, Karnataka, India",jobspy:linkedin,,,"LLM, Machine learning, NLP",,https://www.linkedin.com/jobs/view/4496303036,2026-11-29,6b4c327bb970025a
-53,Maybe,AI Developer Associate,RC GROUPS AI,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4494280552,2026-11-29,dc0e78af96e3b66a
-24,,"Robotics Engineer (Universal Robots, Bangalore - India)",Universal Robots,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4413607111,2026-11-29,8cc5b81dfa6f2024
-24,,Artificial Intelligence Engineer,Johnson & Johnson,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4495619228,2026-11-29,74bbdc450e5331a6
-20,,Design Engineer - Aerospace and Defense,Pexrise Solutions,"Bengaluru, India",jobspy:naukri,,2,,,https://www.naukri.com/job-listings-design-engineer-aerospace-and-defense-pexrise-solutions-bengaluru-2-to-6-years-291126003760,2026-11-29,b84df50c81ee8b89
+89,Strong,"Software Engineer- 2- 4years- AI Native, Python, Golang, Java",Cisco,"KA, India",jobspy:indeed,,2,"Java, Python",Go,https://in.indeed.com/viewjob?jk=7dcc467437e66bcc,2026-11-30,9b6478fa285de5f2
+82,Strong,V&V Engineer for AI,Quest Global,"KA, India",jobspy:indeed,,,"AWS, CI/CD, Git, Java, Machine learning, Python","Azure, Selenium/QA",https://in.indeed.com/viewjob?jk=31fbfdb442556e5c,2026-11-30,66e8cd8acd078918
+72,Strong,Junior/Associate Data Engineer (Platform and Reliability),Dexcom,"KA, India",jobspy:indeed,,1,"Kafka, Python, SQL","GCP, Go, Terraform",https://in.indeed.com/viewjob?jk=210cdf890f89f1c5,2026-11-30,1eb794081ab01b68
+63,Maybe,AI / ML Data Scientist I,Nielsen,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4494531156,2026-11-30,3ede9b82b4643d0a
+54,Maybe,Software Test Engineer,Coducer Technologies Private Limited,"KA, India",jobspy:indeed,₹3.4–15.7 LPA,2,"CI/CD, Git, Java, Python, SQL",Selenium/QA,https://in.indeed.com/viewjob?jk=957652bd21d24cd7,2026-11-30,bdb7a27553d67216
+52,Maybe,Commercial Fullstack AI Engineer,Gilead Sciences,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4495694735,2026-11-30,9836ccfe75439edf
+52,Maybe,CRM AI Engineer,Gilead Sciences,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4495940324,2026-11-30,e43bb7d7cb8b4847
+51,Maybe,Predictive Analytics Engineer - Industrial AI,Hirednex Edutech Private Limited,Greater Bengaluru Area,jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4494514354,2026-11-30,aa6e018d0e9872af
+50,Maybe,Automation Engineer,KAS Services,"Bengaluru, India",jobspy:naukri,,1,Python,,https://www.naukri.com/job-listings-automation-engineer-kas-services-bengaluru-1-to-3-years-301126021087,2026-11-30,0eb28acf2535a8fb
+47,Maybe,Full Stack Engineer,firstam,"IND, Karnataka, Bangalore",ats:Workday,,,,,https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Karnataka-Bangalore/Full-Stack-Engineer_R059257,2026-11-29,490f7eee70c3f55a
+46,Maybe,Software Engineer,NXP Semiconductors,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4495910835,2026-11-30,a68ff67bd402f9d4
+45,Maybe,Advanced Data Scientist,Zebra Technologies,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4494529028,2026-11-30,00fdc424fd670b57
+44,,Data Engineer,Cisco,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4496345121,2026-11-30,f4f7dd61b7d1fe6d
+33,,AI Engineer – Computer Vision,Arohana Tech Solutions Private Limited,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,Computer vision,https://www.linkedin.com/jobs/view/4495926716,2026-11-30,d4ee8f5582d34d53
+27,,KYC Analyst (03 Months Fixed Term Contract),ig,"Bangalore, India",ats:Workday,,,,,https://ig.wd103.myworkdayjobs.com/ext_ig/job/Bangalore-India/KYC-Analyst--03-Months-Fixed-Term-Contract-_R_18163-1,2026-11-29,c602e49a0d10ec29
+27,,"Engineer, Test Automation 4A",Genpact,"KA, India",jobspy:indeed,,,Agents,Selenium/QA,https://in.indeed.com/viewjob?jk=51904a0599d5fd23,2026-11-30,ee841eb74bd93f81
+26,,Junior SOC Analyst-1,owensminor,3609 OM Halyard India,ats:Workday,,,,,https://owensminor.wd1.myworkdayjobs.com/omcareers/job/3609-OM-Halyard-India/Junior-SOC-Analyst-1_REQ_26_34033,2026-11-29,15de480ba7b44663
+26,,Workday Data Consultant (India),topbloc,India - Remote,ats:Workday,,,,,https://topbloc.wd5.myworkdayjobs.com/topbloc_careers/job/India---Remote/Workday-Data-Consultant--India-_R0002259,2026-11-29,460daa7aacb59115
+25,,Compliance/MLRO Specialist India ,ebanx,"Mumbai, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/ebanx/jobs/8218081003,2026-11-29,7b081622638cc255
+25,,Oracle Fusion Analytics – Finance Functional Consultant,jadeglobal,"Pune, Maharashtra",ats:Workday,,,,,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Oracle-Fusion-Analytics---Finance-Functional-Consultant_R-106644,2026-11-29,0f7d931d10327bde
+25,,Finance Analyst (AR Billing- Invoice Generation),ncratleos,"MUMBAI, IND",ats:Workday,,,,,https://ncratleos.wd1.myworkdayjobs.com/ext_apacatleos/job/MUMBAI-IND/Finance-Analyst_R1154100,2026-11-29,48ebb59504814816
+25,,Junior SOC Analyst-2,owensminor,3609 OM Halyard India,ats:Workday,,,,,https://owensminor.wd1.myworkdayjobs.com/omcareers/job/3609-OM-Halyard-India/Junior-SOC-Analyst-2_REQ_26_34034,2026-11-29,aafca6e37b3be479
+25,,Associate SDET Engineer,coherehealth,"Hyderabad, Telangana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/coherehealth/jobs/7693298003,2026-11-29,f09eb346ae9f0013
+25,,Operations Engineer,TP,"Bengaluru, India",jobspy:naukri,,2,CI/CD,ServiceNow,https://www.naukri.com/job-listings-operations-engineer-tp-bengaluru-2-to-6-years-301126016608,2026-11-30,414f5d7d93aefc27
+24,,Accounts Payable Analyst,stripe,Bengaluru,ats:Greenhouse,,,,,https://stripe.com/jobs/search?gh_jid=8411217,2026-11-29,461ad7b973351086
+24,,Software Asset Management,unisys,"Bangalore, KA, India",ats:Workday,,,,,https://unisys.wd5.myworkdayjobs.com/external/job/Bangalore-KA-India/Software-Asset-Management_REQ577244,2026-11-29,99be334f99c77676
+23,,SOC Analyst,owensminor,3609 OM Halyard India,ats:Workday,,,,,https://owensminor.wd1.myworkdayjobs.com/omcareers/job/3609-OM-Halyard-India/SOC-Analyst_REQ_26_34029,2026-11-29,f711fcdbe20f1224
+23,,Associate Technical Implementation Engineer,qualys,Pune,ats:Workday,,,,,https://qualys.wd5.myworkdayjobs.com/careers/job/Pune/Associate-Technical-Implementation-Engineer_R0005352,2026-11-29,d225c84406b9df35
+23,,Payroll Operations Analyst,warnerbros,"Hyderabad, Office Level 3 & 4, Block A - East Wing",ats:Workday,,,,,https://warnerbros.wd5.myworkdayjobs.com/global/job/Hyderabad-Office-Level-3--4-Block-A---East-Wing/Payroll-Operations-Analyst_R000109199,2026-11-29,86e3e91318f9c619
+22,,US Credit Research Analyst ,guidepoint,"Mumbai, Maharashtra, India; Pune, Maharashtra, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/guidepoint/jobs/8959578002,2026-11-29,a68a158dcf1ec092
+22,,Incident Management (ATM Industry),ncratleos,"MUMBAI, IND",ats:Workday,,,,,https://ncratleos.wd1.myworkdayjobs.com/ext_apacatleos/job/MUMBAI-IND/Incident-Management_R1154296-1,2026-11-29,6509081a8afe5bb0
+21,,"Practice Test Content Editor, Physics (Contract)",studycontractors,Remote India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/studycontractors/jobs/4949513008,2026-11-29,b2d22cc3d565ecf6
+21,,Hardware Asset Management,unisys,"Bangalore, KA, India",ats:Workday,,,,,https://unisys.wd5.myworkdayjobs.com/external/job/Bangalore-KA-India/Hardware-Asset-Management_REQ577245,2026-11-29,83493f1bbfdba8e3
+20,,Oracle EBS R12 Technical,jadeglobal,"Pune, Maharashtra",ats:Workday,,,,,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Oracle-EBS-R12-Technical_R-106680,2026-11-29,35f5cc5a77ed0f0e
+20,,Field Service Engineer,ncratleos,"INDIA VIRTUAL, IND",ats:Workday,,,,,https://ncratleos.wd1.myworkdayjobs.com/ext_apacatleos/job/INDIA-VIRTUAL-IND/Field-Service-Engineer_R1155494,2026-11-29,f078e8d82b1ab2ff
+19,,"SCM Consultant - Procurement, Inventory, OM",jadeglobal,"Pune, Maharashtra",ats:Workday,,,,,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/SCM-Consultant---Procurement--Inventory--OM_R-106633,2026-11-29,35310c7d7cec0e4b
+18,,Gas insulated switchgear installation engineer,hitachi,"Chennai, Tamil Nadu, India",ats:Workday,,,,,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Gas-insulated-switchgear-installatoin-engineer_R0133723,2026-11-29,c45832c5f3257eba
+18,,"Associate, Sports & Entertainment, India",wppmedia,"Gurgaon, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/wppmedia/jobs/5484698008,2026-11-29,76c62ad193635e5c
+17,,Security Consultant II (VAPT/Red Teaming),gruve,"Pune, Maharashtra, India",ats:Greenhouse,,,,,https://gruve.ai/careers/?gh_jid=5490406008,2026-11-29,ba99a86876a4727c
+17,,Strategic Research Associate,guidepoint,"Gurugram, Haryana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/guidepoint/jobs/8023431002,2026-11-29,61d8d124be6411d6
+17,,IT Infrastructure Systems Administrator,hitachi,"Hyderabad, Telangana, India",ats:Workday,,,,,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hyderabad-Telangana-India/IT-Infrastructure-Systems-Administrator_R0150126,2026-11-29,d0f364b9b40055e4
+17,,"PPM Consultant - Costing, Project & Resource Mgmt",jadeglobal,"Pune, Maharashtra",ats:Workday,,,,,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/PPM-Consultant---Costing--Project---Resource-Mgmt_R-106628,2026-11-29,227c04aa9025db84
+17,,Technical Writer,kaleris,Chennai,ats:Workday,,,,,https://kaleris.wd501.myworkdayjobs.com/kaleris_careers/job/Chennai/Technical-Writer_R-100645,2026-11-29,4526aa0addf49b95
+17,,Accounting Analyst,stripe,Bengaluru,ats:Greenhouse,,,,,https://stripe.com/jobs/search?gh_jid=8401662,2026-11-29,9927d662524fc8cf
+16,,SDC Recruiter,stripe,Bangalore,ats:Greenhouse,,,,,https://stripe.com/jobs/search?gh_jid=8288879,2026-11-29,ae206a06be6ce294
+15,,Research Integrity Adviser,springernature,Pune,ats:Workday,,,,,https://springernature.wd3.myworkdayjobs.com/springernaturecareers/job/Pune/Research-Integrity-Adviser_JR107174-1,2026-11-29,e5a611fb78e630b6
+13,,Threat Hunting Specialist ,gruve,"Pune, Maharashtra, India",ats:Greenhouse,,,,,https://gruve.ai/careers/?gh_jid=5490426008,2026-11-29,62034b43858beba1
+13,,Integration -Matillion to Rivery Migration,jadeglobal,"Pune, Maharashtra",ats:Workday,,,,,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Integration--Matillion-to-Rivery-Migration_R-106539,2026-11-29,42995624c8d6b517
+13,,People Services - Global Mobility Coordinator,ashfieldadvisory,"Gurugram, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/ashfieldadvisory/jobs/8416359,2026-11-29,3620454f9b063f64
