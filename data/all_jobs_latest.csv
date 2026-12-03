@@ -1,17 +1,62 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-98,Strong,Data and Applied Science Associate,SAP,"KA, India",jobspy:indeed,,1,"Agents, Deep learning, LLM, LangGraph, Machine learning, NLP, Pandas, Python, SQL, TensorFlow, Time series, scikit-learn","PyTorch, Ruby, SAP",https://in.indeed.com/viewjob?jk=1ce82323cd34c2ff,2026-12-02,16847b99d2cca7d7
-95,Strong,AI/ML Software Engineer,Siemens Healthineers,"KA, India",jobspy:indeed,,,"Agents, CI/CD, Deep learning, Docker, Embeddings, FAISS, FastAPI, Git, LLM, LLM evaluation, LangChain, LangGraph, MCP, Machine learning, NLP, Python, RAG, REST","Azure, MLOps, Prompt engineering",https://in.indeed.com/viewjob?jk=0dacf650cbb8306f,2026-12-02,493f93dd77269d2e
-94,Strong,Python Developer (LLM+RAG),Bounteous,"Bengaluru, India",jobspy:naukri,,1,"LLM, NLP, Python, RAG, REST, SQL",,https://www.naukri.com/job-listings-python-developer-llm-rag-bounteous-bengaluru-1-to-3-years-021226016376,2026-12-02,888bda53154f9eff
-85,Strong,"Applied Scientist I, Print On Demand Science",Amazon.com,"KA, India",jobspy:indeed,,,"C++, Deep learning, Java, Machine learning, NLP, Python, SQL","Computer vision, GenAI",https://in.indeed.com/viewjob?jk=687b75d4fe778c53,2026-12-01,528950f3ef6ba7f8
-80,Strong,"Software Engineer, Java",NatWest Group,"KA, India",jobspy:indeed,,,"AWS, Java, Kafka, PostgreSQL, Python","Angular, GCP, JavaScript",https://in.indeed.com/viewjob?jk=7f0ced93aefa5be1,2026-12-02,2dd5376962afd4b1
-72,Strong,SDE- Frontend,Prismforce Private Limited,"KA, India",jobspy:indeed,,,"AWS, CI/CD, Docker, Git, Kafka, Machine learning","Angular, JavaScript, Kubernetes, React",https://in.indeed.com/viewjob?jk=8dc1051a57f98eee,2026-12-02,82aab92ec70e4dff
-64,Maybe,AI & Cyber Engineer,Johnson Controls,"KA, India",jobspy:indeed,,2,"Agents, CI/CD, FAISS, LLM, NLP, Python, RAG, REST","Azure, Ruby, Salesforce",https://in.indeed.com/viewjob?jk=78a3aa21456c99d6,2026-12-02,af978d4b3528de85
-64,Maybe,AI/ML Engineer,Sourcebae,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4497617223,2026-12-02,e04979e7335e7647
-64,Maybe,"AI Engineer - RAG, AWS, Ci/cd",Career Update,"Bengaluru, Karnataka, India",jobspy:linkedin,,,"AWS, CI/CD, RAG",,https://www.linkedin.com/jobs/view/4497613235,2026-12-02,ac49862d472c0676
-64,Maybe,Machine Learning Engineer,Spydra,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4495163365,2026-12-02,f5615b7545efe089
-64,Maybe,Machine Learning Engineer,eBay,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4495174864,2026-12-02,2458aa86faab0d9e
-57,Maybe,Technical Consultant,SymphonyAI,"KA, India",jobspy:indeed,₹11.5–17.2 LPA,2,"CI/CD, Docker, Git, Java, LLM, Linux, NLP, PostgreSQL, Python, REST, SQL","Azure, Embedded C, Kubernetes",https://in.indeed.com/viewjob?jk=c60c30dcb1344a1b,2026-12-02,dbfc1da9a6df88c7
-49,Maybe,AI Engineer (Agentic Systems),GravityONE,"Bengaluru South, Karnataka, India",jobspy:linkedin,,,Agents,,https://www.linkedin.com/jobs/view/4497618225,2026-12-02,2ae3dad2b39d6f6d
-39,,Content Growth Engineer,Unwrap Hub Private Limited,"KA, India",jobspy:indeed,"INR 931–1,862 hourly",1,,,https://in.indeed.com/viewjob?jk=bc873acb91ef519c,2026-12-02,7a450b7ffccb9466
-33,,Solution Engineer,ABB,"Bengaluru, India",jobspy:naukri,,2,"Docker, REST",Azure,https://www.naukri.com/job-listings-solution-engineer-abb-india-limited-bengaluru-2-to-5-years-021226022177,2026-12-02,2d8b2c2357d3cae9
-23,,Digital Analytics (Web & Customer Insights) - 2 To 5 Years,Emerson,"Bengaluru, India",jobspy:naukri,₹15.0–22.5 LPA,2,,,https://www.naukri.com/job-listings-digital-analytics-web-customer-insights-2-to-5-years-emerson-bengaluru-2-to-5-years-021226023943,2026-12-02,83294a04955d8c2b
+95,Strong,"Software Engineering Professional 2, AI Engineering",BT Group,"KA, India",jobspy:indeed,,,"Java, Python",,https://in.indeed.com/viewjob?jk=349d60cb86ba377b,2026-12-02,e81c4cba66d19d1a
+94,Strong,AI/ML Engineer - Data Quality & Intelligent Automation,RadCube,"KA, India",jobspy:indeed,,,"AWS, LLM, LangChain, LangGraph, Machine learning, NLP, Python","Azure, Prompt engineering",https://in.indeed.com/viewjob?jk=e91cb479def9094d,2026-12-02,2a14b9a5957b0f58
+84,Strong,Forward Deployed AI Engineer,BT Group,"KA, India",jobspy:indeed,,,"AWS, Agents, CI/CD, FAISS, Git, LLM, Machine learning, NLP, Python, RAG","Azure, GCP, GenAI, Kubernetes, MLOps, Prompt engineering, Terraform",https://in.indeed.com/viewjob?jk=9bea8ee374950127,2026-12-02,da72660019b10b7e
+83,Strong,Fullstack developer- Python,HSBC,"KA, India",jobspy:indeed,,,"C++, Docker, FastAPI, Java, Pandas, Python, REST, Spring Boot","Kubernetes, React",https://in.indeed.com/viewjob?jk=516c7cc266a418bb,2026-12-02,e2803b56919d4a83
+81,Strong,AI Solutions Engineer – Quality & Digitalization,Siemens Healthineers,"KA, India",jobspy:indeed,,,"Machine learning, Python",Azure,https://in.indeed.com/viewjob?jk=02e528616f1287af,2026-12-02,02a2dcb4c5feec3c
+64,Maybe,Forward Deployed Engineer / On-Device ML | Speech AI Startup | Android & Qualcomm,jobgether,India,ats:Lever,,,"Agents, Machine learning, TensorFlow",Android/iOS,https://jobs.lever.co/jobgether/8dee556e-fa5b-4345-9617-1e8ecf61c2a8,2026-12-02,584726d3fcfc8f5e
+64,Maybe,PHP Developer (WordPress),jobgether,India,ats:Lever,,2,"MySQL, Payments, SQL","JavaScript, PHP",https://jobs.lever.co/jobgether/c2c7aa0a-dac1-418f-9739-800fde9f9b30,2026-12-02,cca4aa75ffa63a66
+64,Maybe,AI/ML Engineer,Texas Instruments,"KA, India",jobspy:indeed,,,Machine learning,Embedded C,https://in.indeed.com/viewjob?jk=3f8b0d85d4a7ee70,2026-12-02,6ae721dec03b5dba
+64,Maybe,"AI Reliability Engineer | Onsite, Bangalore",Optiv,"KA, India",jobspy:indeed,,,"AWS, Agents, Machine learning","Azure, GCP, Kubernetes",https://in.indeed.com/viewjob?jk=2923054bdc000619,2026-12-02,2a7b2e4e37e5dc83
+64,Maybe,Software Engineer,"Sense Talent Labs, Inc.","KA, India",jobspy:indeed,,,"MySQL, Spring Boot",,https://in.indeed.com/viewjob?jk=499a42c94e5b88c1,2026-12-02,6e4e51006e649061
+64,Maybe,AI/ML Engineer (Voice Agents),RemoteStar,"Bengaluru, Karnataka, India",jobspy:linkedin,,,"Agents, Machine learning",,https://www.linkedin.com/jobs/view/4495197398,2026-12-02,2c73900d1caa64aa
+64,Maybe,Applied ML Engineer,Arborum Labs,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4494275341,2026-12-02,555abdd72dd75efd
+64,Maybe,Analyst Data Science Mktg,Empower,"KA, India",jobspy:indeed,,1,"AWS, Machine learning, Python, Time series",Power BI/Tableau,https://in.indeed.com/viewjob?jk=a8c1068eb0bc8cbf,2026-12-03,34018a5e6efbead8
+62,Maybe,"Risk Specialist I, AWS Payments and Fraud Prevention",Amazon.com,"KA, India",jobspy:indeed,,2,"AWS, Agents, Machine learning, Payments, SQL",GenAI,https://in.indeed.com/viewjob?jk=7fd69c6562707e2c,2026-12-02,2ac358efc115104b
+54,Maybe,Junior AI Engineer,Luxoft,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4497649317,2026-12-02,fe2b4a45dd568448
+51,Maybe,Pursuit Management I,HCLTech,"KA, India",jobspy:indeed,,,Machine learning,,https://in.indeed.com/viewjob?jk=3ae8e6600b8b72e1,2026-12-02,a67cd1b5df768fc3
+46,Maybe,"Agentic AI Developer, Req #1512",ePlus inc.,"Bengaluru East, Karnataka, India",jobspy:linkedin,,,Agents,,https://www.linkedin.com/jobs/view/4496998233,2026-12-03,38b13801773060c6
+45,,Analyst - Data Engineering,LatentView Analytics,"KA, India",jobspy:indeed,,1,"AWS, Git, Python, SQL","Airflow, Azure, GCP, Power BI/Tableau",https://in.indeed.com/viewjob?jk=b12be5cef2df041c,2026-12-02,41132eeb370c4f8c
+37,,Solution Engineer,ABB,"KA, India",jobspy:indeed,,,"CI/CD, Docker, Microservices, Payments, Python, REST","Angular, Azure, C#/.NET, JavaScript, Kubernetes, React, Terraform, TypeScript",https://in.indeed.com/viewjob?jk=4d610d31c9e7d5c1,2026-12-02,70d68570817db84f
+35,,Generative AI Engineer,Persistent Systems,Greater Bengaluru Area,jobspy:linkedin,,,,GenAI,https://www.linkedin.com/jobs/view/4497645143,2026-12-02,f49d552a8a6ba0d0
+29,,Quality Engineer I INT,Tyson Foods Incorporated,"KA, India",jobspy:indeed,,2,"CI/CD, SQL","SAP, Selenium/QA",https://in.indeed.com/viewjob?jk=95ff549a92887cf4,2026-12-02,a5030a148c4fb430
+28,,IAM Compliance Engineer (Hybrid),smartsheet,"Bangalore, INDIA",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/smartsheet/jobs/8429375,2026-12-02,2a072ef43518cab2
+27,,Supply Chain Management Engineer,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/de7b7710-db09-48dc-9ac1-f1ffcf9e6502,2026-12-02,fec43afc014fab0b
+26,,Junior Software Test (Q&A) Engineer ( up to 3.5 LPA),IndieKidz GmbH,Remote (India),ats:Join,,,,,https://join.com/companies/indiekidzeu/17003075,2026-12-02,87269d8a89ecf953
+25,,Interview Engineer (India),interviewengineering,Remote (India),ats:Greenhouse,,,,,https://job-boards.greenhouse.io/interviewengineering/jobs/8967856002,2026-12-02,67f51b1dee98f715
+25,,Data Integration Engineer,nimble international,"Hyderabad, Telangana",ats:Paylocity,,,,,https://recruiting.paylocity.com/recruiting/Jobs/Details/4700274,2026-12-02,d288c8696681bb9a
+25,,Data Engineering LMTS,salesforce,India - Hyderabad,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686,2026-12-02,3364c5f9a117c25c
+25,,Quality Engineer Automation - R01574449,brillio-2,"Bangalore, Karnataka, India",ats:Lever,,,,,https://jobs.lever.co/brillio-2/a3728cfb-ccbc-43bc-b501-ed4cd2a0cb84,2026-12-02,2a495bb3853d250a
+25,,Drives Engineer,Yume Technologies,"Bengaluru(Nagasandra), India",jobspy:naukri,,2,,,https://www.naukri.com/job-listings-drives-engineer-yume-technologies-bengaluru-2-to-3-years-021226055357,2026-12-02,65cbb397a0147321
+24,,Product Designer (China Team) | India (Remote),cambly,Bengaluru,ats:Ashby,,,,,https://jobs.ashbyhq.com/cambly/fb0b54fc-60b2-4fba-b4e8-b921edf8b48d,2026-12-02,9892df1254b20d27
+22,,Journey Project Coordinator - Bangalore,fortis,"Bangalore, Karnataka",ats:BambooHR,,,,,https://fortis.bamboohr.com/careers/80,2026-12-02,cac50e8be310d8cf
+22,,Payroll Analyst,ameriprise,"Noida, Uttar Pradesh, India",ats:Workday,,,,,https://ameriprise.wd5.myworkdayjobs.com/ameriprise/job/Noida-Uttar-Pradesh-India/Payroll-Analyst_R26_4549-1,2026-12-02,7660694118eaed99
+22,,REDE Consulting is Hiring: FedRAMP 20x Certification Team,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/0b766525-c67c-4e92-ad9f-964f7ae8e343,2026-12-02,0a1731042cd3d681
+22,,Offline CB Ops Associate- Noida,paytmpayments,"Noida, Uttar Pradesh",ats:Lever,,,,,https://jobs.lever.co/paytmpayments/25d976e9-283a-4880-8f65-82b2f0eeda8a,2026-12-02,b1b9200c32cb6e86
+21,,Business Development & Partnerships Analyst,fireworkhq,India,ats:Lever,,,,,https://jobs.lever.co/fireworkhq/0ac1034e-771f-4ef3-9ce8-69008ef192d9,2026-12-02,86bea8c678698569
+20,,Associate Specialist – Hydraulics,pentair,Noida,ats:Workday,,,,,https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/Noida/Associate-Specialist---Hydraulics_R23925,2026-12-02,520056c0a34847bf
+20,,Reference Data Operations Analyst,worldquant,Mumbai,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/worldquant/jobs/4730267006,2026-12-02,30a0c9a80f0edeb4
+19,,Global Travel Consultant - Bangalore,fortis,"Bangalore, Karnataka",ats:BambooHR,,,,,https://fortis.bamboohr.com/careers/77,2026-12-02,4dcda30ad741ebef
+19,,Journey Project Coordinator - Delhi,fortis,Gurgaon,ats:BambooHR,,,,,https://fortis.bamboohr.com/careers/81,2026-12-02,8d88c54711550bc7
+19,,PLC/SCADA Engineer,royalihc,Navi Mumbai,ats:Workday,,,,,https://royalihc.wd103.myworkdayjobs.com/external_career/job/Navi-Mumbai/PLC-SCADA-Engineer_R0007702,2026-12-02,785e36902b5200d9
+18,, Odoo Consultant / Business Analyst ,ofti,India,ats:BambooHR,,,,,https://ofti.bamboohr.com/careers/90,2026-12-02,921c35f70e1b9571
+17,,Supervisor - Document Intelligence,globalhealthcareexchangeinc,"Hyderabad, Telangana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4734623005,2026-12-02,09f0eebb5bb72416
+17,,Service Operations Analyst II,ncratleos,"MUMBAI, IND",ats:Workday,,,,,https://ncratleos.wd1.myworkdayjobs.com/ext_apacatleos/job/MUMBAI-IND/Service-Operations-Analyst-II_R1155243,2026-12-02,b7014d33ea064f50
+17,,"Engineer, Mechanical-3",pentair,Noida,ats:Workday,,,,,https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/Noida/Engineer--Mechanical-3_R24516,2026-12-02,42ebd4b516cb35c2
+17,,PgM - Business Operations (Founders Office),realfast,Bengaluru,ats:Ashby,,,,,https://jobs.ashbyhq.com/realfast/0fcaf4ae-7ef0-4725-b755-d560b3bf510d,2026-12-02,029ca22690a1f7f3
+17,,Junior Penetration Tester,thoropass,"LATAM, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/thoropass/jobs/6274262004,2026-12-02,e073be0229460bb4
+16,,Global Travel Consultant - Delhi,fortis,Gurgaon,ats:BambooHR,,,,,https://fortis.bamboohr.com/careers/78,2026-12-02,2223eb3b6121f5a1
+16,,Structural Design Engineer ,jmtconsultants,"Delhi, Uttar Pradesh",ats:BambooHR,,,,,https://jmtconsultants.bamboohr.com/careers/508,2026-12-02,952efe300966fb5d
+16,,Legal Contracts- Lending- DGM,paytm,"Noida, Uttar Pradesh",ats:Lever,,,,,https://jobs.lever.co/paytm/5f1e17c5-92e7-4003-b50a-76ca80b2ace4,2026-12-02,01abe07f42d912fd
+16,,"Engineer, Mechanical-2",pentair,Noida,ats:Workday,,,,,https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/Noida/Engineer--Mechanical-2_R24515,2026-12-02,65bdb94447d2dcda
+16,,Adaptive Planning Specialist,telus-digital,Bengaluru,ats:Ashby,,,,,https://jobs.ashbyhq.com/telus-digital/7648e966-f410-415e-a0e6-9ec87e8aa9c1,2026-12-02,eb4df7e9b71c943d
+16,,General Finance Analyst II ,telus-digital,Bengaluru,ats:Ashby,,,,,https://jobs.ashbyhq.com/telus-digital/fe280a75-f705-43e4-b944-8be1fe025b13,2026-12-02,e57be4d8956a3196
+16,,Data Specialist - R01573371,brillio-2,"Bangalore, Karnataka, India",ats:Lever,,,,,https://jobs.lever.co/brillio-2/5b895b54-f9dd-45dc-a9b2-2004289da731,2026-12-02,65a449484584d6e5
+15,,Talent Acquisition Coordinator,forwardnetworks,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/forwardnetworks/jobs/8010827003,2026-12-02,e89139b6214fd505
+15,,Document Intelligence Analyst II,globalhealthcareexchangeinc,"Hyderabad, Telangana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4734613005,2026-12-02,e1f7686f7e49a566
+15,,IT Infrastructure & Information Security Officer,karya,"Bengaluru, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/karya/jobs/5498282008,2026-12-02,42bb52d71d35b45e
+15,,GTM Engineer - Salesforce & Clay,sitetracker,Bangalore,ats:Lever,,,,Salesforce,https://jobs.lever.co/sitetracker/48f75a59-4540-46e4-be57-8a2bee94dfc2,2026-12-02,b28c27d0449cc838
+14,,QC Coordinator,fulkrum,"Mumbai, Maharashtra",ats:BambooHR,,,,,https://fulkrum.bamboohr.com/careers/322,2026-12-02,0302aa2f54a3595c
+14,,Document Intelligence Analyst I,globalhealthcareexchangeinc,"Hyderabad, Telangana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4734601005,2026-12-02,10e65ac0a877f300
+13,,Grant Writer,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/14ec5295-1da1-440a-8d13-c38a014704d0,2026-12-02,94406deb71d1664b
+13,,Executive Assistant,karya,Bengaluru ,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/karya/jobs/5497438008,2026-12-02,00e9dadc7bca4dfc
