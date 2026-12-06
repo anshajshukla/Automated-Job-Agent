@@ -1,5 +1,39 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-64,Maybe,IT Solution Expert - AI Engineer (SAP Focus),Siemens,"KA, India",jobspy:indeed,,,"Agents, LLM, MCP, Machine learning, NLP","Prompt engineering, SAP, ServiceNow",https://in.indeed.com/viewjob?jk=983bfddb5c415a1b,2026-12-05,2dc4d0dfab1cc654
-64,Maybe,Machine Learning Engineer,KPMG India,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4497734204,2026-12-05,0b16e4533bbe0720
-54,Maybe,AI Software Engineer,Kasparro AI,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4497745604,2026-12-05,cbf5016dadf92e86
-52,Maybe,AI Automation Engineer,Hitachi Energy,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4455774089,2026-12-05,0220fb564ca51e81
+64,Maybe,"AI / Generative AI Engineer – Python, LLMs, RAG, AI Agents, Azure OpenAI & AWS Bedrock",synechron,Bengaluru - Bellandur (GTP),ats:Workday,,,"AWS, Agents, LLM, NLP, Python, RAG","Azure, GenAI",https://synechron.wd1.myworkdayjobs.com/synechroncareers/job/Bengaluru---Bellandur-GTP/AI---Generative-AI-Sr-Associate_JR1043353-6,2026-12-05,cacb51e0c78ffe72
+64,Maybe,AI ML Data Engineer,synechron,Chennai - Client Location,ats:Workday,,,Machine learning,,https://synechron.wd1.myworkdayjobs.com/synechroncareers/job/Chennai---Client-Location/AI-ML-Data-Engineer--Scientist_JR1042469,2026-12-05,835686a7281842ea
+64,Maybe,Application Software Engineer,Oracle,"KA, India",jobspy:indeed,,2,"Agents, Docker, MySQL, PostgreSQL, SQL","Angular, Kubernetes, Node.js, React, TypeScript",https://in.indeed.com/viewjob?jk=6f63e744634d50aa,2026-12-06,c072647695ecc4ef
+64,Maybe,AI Engineer – Agentic AI & RAG,HYrEzy Tech Solutions,"Bengaluru, Karnataka, India",jobspy:linkedin,,,"Agents, RAG",,https://www.linkedin.com/jobs/view/4497769899,2026-12-06,fa8eee8c0de70d12
+61,Maybe,"Data Science Consultant II (Predictive Modeling, ML)",Blue Yonder,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4494121720,2026-12-06,900aea282edff217
+59,Maybe,IN_Senior Associate_AI Engineer_Data and Analytics_Advisory_Bangalore,PwC,"KA, India",jobspy:indeed,,,"Agents, FAISS, LLM, Machine learning, Microservices, NLP, RAG","GenAI, MLOps",https://in.indeed.com/viewjob?jk=cd1cafbc6ed06a6a,2026-12-06,30fe99043817b54b
+54,Maybe,"AI Engineer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",HONHR,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4498937483,2026-12-06,24acdbf74b0a5d22
+51,Maybe,Java Angular Developer,synechron,Bengaluru - Bellandur (GTP),ats:Workday,,,Java,Angular,https://synechron.wd1.myworkdayjobs.com/synechroncareers/job/Bengaluru---Bellandur-GTP/Java-Angular-Developer_JR1046621-1,2026-12-05,e2748abb76a380bc
+47,Maybe,"Data Scientist in Delhi, Kolkata, Mumbai, Bangalore, Chennai",HONHR,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4498924709,2026-12-06,aec699cf1b9bf32a
+46,Maybe,Software Engineer,Cisco,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4498941906,2026-12-06,03c6fdfa803232c8
+44,,Data Engineer,synechron,Pune - Kharadi (EON-II),ats:Workday,,,,,https://synechron.wd1.myworkdayjobs.com/synechroncareers/job/Pune---Kharadi-EON-II/Data-Engineer_JR1046588-1,2026-12-05,1b389b6aaa69f419
+34,,Gen AI Data Scientist,Fractal,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,GenAI,https://www.linkedin.com/jobs/view/4464860235,2026-12-06,24bf863929764dbc
+31,,Junior Computer Vision Researcher,Auric AI Labs,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,Computer vision,https://www.linkedin.com/jobs/view/4497775624,2026-12-06,33f42cce4da64ba4
+28,,Computer Vision Researcher,Auric AI Labs,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,Computer vision,https://www.linkedin.com/jobs/view/4497772748,2026-12-06,67009266cd7c6597
+27,,"Forward Deployed Engineer, India",spacexglobal,"New Delhi, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/spacexglobal/jobs/8946145002,2026-12-05,46433a786a2ef7ff
+25,,"Field Engineer, India",spacexglobal,"New Delhi, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/spacexglobal/jobs/8955930002,2026-12-05,786984492b56761a
+23,,Credit Analyst,ashland,IN-HYDERABAD-DIVYASHREE,ats:Workday,,,,,https://ashland.wd12.myworkdayjobs.com/ashlandcareers1/job/IN-HYDERABAD-DIVYASHREE/Credit-Analyst_2026-0721,2026-12-05,d5864dc2e52147c5
+23,,Recruiter - India ,oscilar,Remote - India,ats:Ashby,,,,,https://jobs.ashbyhq.com/oscilar/44121645-f457-432a-95db-486fe0e44f36,2026-12-05,3791fea94aa9ce06
+21,,Engineer-ECS,rehlko,Pune,ats:Workday,,,,,https://rehlko.wd12.myworkdayjobs.com/reh/job/Pune/Engineer-ECS_R05254,2026-12-05,cba845c5bdab0771
+20,,Finance Associate,nature,"New Delhi, India",ats:Workday,,,,,https://nature.wd108.myworkdayjobs.com/externalcareers/job/New-Delhi-India/Finance-Associate_JR103282,2026-12-05,211913f21274a4da
+20,,Vendor Management Reporting Analyst,theeconomistgroup,Gurugram,ats:Greenhouse,,,,,https://job-boards.eu.greenhouse.io/theeconomistgroup/jobs/5044528101,2026-12-05,a6c7180a3c586311
+20,,Engr I-Ntwk Operations,verizon,"Chennai, India",ats:Workday,,,,,https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Chennai-India/Engr-I-Ntwk-Operations_R-1104265,2026-12-05,3a9573c660dc5993
+19,,Order Management Analyst (Shift Hours),outreach,Hyderabad,ats:Lever,,,,,https://jobs.lever.co/outreach/7e452ec5-0456-49fe-bcaa-598a249895e9,2026-12-05,43136bfbbba704df
+18,,Talent Acquisition Associate,crowe,Noida Uttar Pradesh India,ats:Workday,,,,,https://crowe.wd12.myworkdayjobs.com/external_careers/job/Noida-Uttar-Pradesh-India/Talent-Acquisition-Associate_R-52714-1,2026-12-05,88920c0c1f480f49
+18,,Am-proposals,rehlko,Pune,ats:Workday,,,,,https://rehlko.wd12.myworkdayjobs.com/reh/job/Pune/Am-proposals_R05198,2026-12-05,20ca75aba1603290
+17,,Federal Tax Consulting Services Associate,crowe,Hyderabad Telangana India,ats:Workday,,,,,https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Federal-Tax-Consulting-Services-Associate_R-52694-1,2026-12-05,0f8d8b6323ec996e
+17,,Third Party Risk Consultant,crowe,Noida Uttar Pradesh India,ats:Workday,,,,,https://crowe.wd12.myworkdayjobs.com/external_careers/job/Noida-Uttar-Pradesh-India/Third-Party-Risk-Consultant_R-52791-1,2026-12-05,7502492c553bdb41
+17,,"Associate, Executive Assistant",capitalone,"Bangalore, In",ats:Workday,,,,,https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Bangalore-In/Associate--Executive-Assistant_R1000342,2026-12-05,5c4955b023b833ff
+16,,DB Benefits Specialist,empower,IND Gurugram,ats:Workday,,,,,https://empower.wd12.myworkdayjobs.com/empower/job/IND-Gurugram/DB-Benefits-Specialist_R0063841,2026-12-05,345ff54af3f15c57
+16,,Billing Supervisor (Shift Hours),outreach,Hyderabad,ats:Lever,,,,,https://jobs.lever.co/outreach/c5e06601-bf7d-4a5d-9a95-8aab54e8f9de,2026-12-05,717d448e1a8b484c
+15,,"Engineer, Electrical Systems - Functional Safety",polaris,"Bangalore, India",ats:Workday,,,,,https://polaris.wd5.myworkdayjobs.com/polarisjobs/job/Bangalore-India/Engineer--Electrical-Systems---Functional-Safety_R32055,2026-12-05,d34819372f793980
+14,,"Strategic Account Executive, Enterprise",spacexglobal,"New Delhi, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/spacexglobal/jobs/8934404002,2026-12-05,4e9cb704eba83a4e
+14,,Coord-Prog & Proj Mgmt,verizon,"Chennai, India",ats:Workday,,,,,https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Chennai-India/Coord-Prog---Proj-Mgmt_R-1103980,2026-12-05,ae2daa5f6d4921e6
+13,,Business Operations Apprentice,crowe,Hyderabad Telangana India,ats:Workday,,,,,https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Business-Operations-Apprentice_R-52662,2026-12-05,43beed0945d7ab1d
+13,,AR Specialist (Shift Hours),outreach,Hyderabad,ats:Lever,,,,,https://jobs.lever.co/outreach/35b682d3-934c-44be-9b2b-16ad61d5967b,2026-12-05,3ad01b5c96710518
+13,,Operations Executive,theeconomistgroup,Gurugram,ats:Greenhouse,,,,,https://job-boards.eu.greenhouse.io/theeconomistgroup/jobs/5053662101,2026-12-05,9fe12b0bd0514272
+13,,Admin Assistant,capitalone,"Bangalore, In",ats:Workday,,,,,https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Bangalore-In/Principal-Coordinator---Admin-Support-Assistant_R246913,2026-12-05,3a5646c4e0567dc9
+6,,Azure Administrator Apprentice,crowe,Hyderabad Telangana India,ats:Workday,,,,Azure,https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Azure-Administrator-Apprentice_R-52660-1,2026-12-05,95d8f6b893e53a13
