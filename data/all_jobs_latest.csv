@@ -1,26 +1,8 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-85,Strong,"Evergreen - AI Engineer, AI FDE",databricks,"Mumbai, India",ats:Greenhouse,,,"AWS, Agents, Hugging Face, LangChain, Machine learning, Pandas, RAG, scikit-learn","Azure, GCP, GenAI, PyTorch, Spark",https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002,2026-12-12,99cfff1f4d425b4d
-85,Strong,Data Scientist,Sankalp Capital,"KA, India",jobspy:indeed,₹12.0–20.0 LPA,,"AWS, Agents, Deep learning, Docker, LLM, Machine learning, NLP, RAG","Azure, GCP, GenAI, Kubernetes, MLOps",https://in.indeed.com/viewjob?jk=f18a2980fecaffb9,2026-12-13,9cf91a81960a4ae0
-64,Maybe,AI & ML Engineers,RC GROUPS AI,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4499588427,2026-12-13,1bded6b1840e335c
-60,Maybe, Full Stack Engineer,orioninnovation,India,ats:Greenhouse,,,"AWS, CI/CD, Java, Payments, REST","Angular, Azure, JavaScript, Node.js, React, Selenium/QA, TypeScript",https://www.orioninc.com/careers/job/?gh_jid=4735106006,2026-12-12,3eb32f9d0517a71e
-44,,Data Engineer,Tibil Solutions,Greater Bengaluru Area,jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4500921163,2026-12-13,9e0dc873553eee86
-30,,Software Automation Engineer I,aspentech,Pune (EMR),ats:Workday,,,,,https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Pune-EMR/Software-Automation-Engineer-I_R9928,2026-12-12,82243fd5c0bce550
-28,,DevOps Engineer,orioninnovation,"Chennai, Tamil Nadu; Pune, Maharashtra, India",ats:Greenhouse,,,,,https://www.orioninc.com/careers/job/?gh_jid=4706099006,2026-12-12,630ab9bf22c5f5a7
-27,,Cloud Engineer I,tracelinkinc,APAC - India - Pune,ats:Greenhouse,,,,,https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5286608007,2026-12-12,0572090ad91ffc2f
-24,,Accounts Payable Analyst,addepar1,"Pune, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/addepar1/jobs/8972772002,2026-12-12,f1cecfd967c86c29
-24,,GTM Engineer,commerceiq,"Bengaluru, Karnataka, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/commerceiq/jobs/8231399003,2026-12-12,b4e6d87a4f8ab2bd
-23,,Forward Deployed Engineer (FDE) ,databricks,Remote - India,ats:Greenhouse,,,,,https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002,2026-12-12,246e7be763f7aa9d
-23,,"Enterprise Account Executive, Bengaluru",okta,"Bengaluru, India",ats:Greenhouse,,,,,https://www.okta.com/company/careers/job-listing/?gh_jid=8003027,2026-12-12,6aebb1ed4786f394
-21,,Alternatives Data Onboarding Specialist,addepar1,"Pune, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/addepar1/jobs/8972723002,2026-12-12,aa5db638853d6f00
-21,,"Solutions Engineer, Okta",okta,"Bengaluru, India",ats:Greenhouse,,,,,https://www.okta.com/company/careers/job-listing/?gh_jid=8168822,2026-12-12,22292f3edc4f3fd0
-20,,"Enterprise Account Executive, Delhi",okta,"New Delhi, India",ats:Greenhouse,,,,,https://www.okta.com/company/careers/job-listing/?gh_jid=8248830,2026-12-12,330393357242a17b
-20,,"Enterprise Account Executive, Mumbai",okta,"Mumbai, India",ats:Greenhouse,,,,,https://www.okta.com/company/careers/job-listing/?gh_jid=8248800,2026-12-12,746e980ec04080f9
-20,,Associate Client Solutions Partner,quantiphi,IN MH Mumbai Eureka,ats:Workday,,,,,https://quantiphi.wd1.myworkdayjobs.com/careers_at_quantiphi/job/IN-MH-Mumbai-Eureka/Associate-Client-Solutions-Partner_JR11997,2026-12-12,a4a1c230d59608b7
-19,,Account Executive - Commercial (Mumbai based),zoom,Mumbai (IND),ats:Workday,,,,,https://zoom.wd5.myworkdayjobs.com/zoom/job/Mumbai-IND/Account-Executive---Commercial_R19846-1,2026-12-12,5f689217fb1b4967
-17,,SDET II (Japan Market),glance,"Bangalore, Karnataka, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/glance/jobs/8476121,2026-12-12,b1567ec48d056bcf
-17,,"Diagnostics Specialist, Supply Chain Management",path,"India, New Delhi Country Program Office",ats:Workday,,,,,https://path.wd1.myworkdayjobs.com/external/job/India-New-Delhi-Country-Program-Office/Diagnostics-Specialist--Supply-Chain-Management_JR2984,2026-12-12,9e0df8dd287b8de2
-17,,Client Solutions Partner,quantiphi,IN KA Bengaluru,ats:Workday,,,,,https://quantiphi.wd1.myworkdayjobs.com/careers_at_quantiphi/job/IN-KA-Bengaluru/Client-Solutions-Partner_JR12570-1,2026-12-12,3eeddf6366ff58c9
-17,,HR Technology Analyst,verifone,"Bengaluru, Karnataka, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/verifone/jobs/8231733003,2026-12-12,e1ec8962428b1b5e
-14,,Performance Marketing Specialist (Fully Remote),winhomeinspection,"Noida, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/winhomeinspection/jobs/4735710006,2026-12-12,74af4a08f43ca928
-13,,Operations Assistant,secretariatadvisorsllc,"Mumbai, Maharashtra, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4547878009,2026-12-12,adc9481963f95bff
-13,,Designer I,syndigo,Remote - India,ats:Greenhouse,,,,,https://syndigo.com/open-positions/?gh_jid=6281955004,2026-12-12,038fa9ffcc55057c
+64,Maybe,Qlik Sense Developer,Xeroadss Pvt Ltd,"KA, India",jobspy:indeed,₹96.0–240.0 LPA,,"AWS, PostgreSQL, Python, REST, SQL","Azure, GCP",https://in.indeed.com/viewjob?jk=ec1a335f9564026c,2026-12-13,7335f475d6de18b6
+51,Maybe,AI Engineer,Foundrings LLP,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4501786957,2026-12-13,55221f4b44fd122b
+46,Maybe,Technical Project Builder – AI-Assisted Development,Alignerr,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4501528962,2026-12-13,8c8bb219cafd859d
+43,,WIFI Embedded Software Engineer,Realtek Bangalore Private Limited,"Bengaluru, India",jobspy:naukri,,0,,Embedded C,https://www.naukri.com/job-listings-wifi-embedded-software-engineer-realtek-bangalore-private-limited-bengaluru-0-to-5-years-231025004616,2026-12-14,974ee9eac9f289d3
+40,,AI Researcher: Reasoning & Retrieval,Auric AI Labs,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4500911747,2026-12-13,79a724ab27f289b8
+38,,Full Stack Developer - Work From Home,Sataware Technologies,India,jobspy:naukri,,0,,"Angular, JavaScript, Node.js, React",https://www.naukri.com/job-listings-full-stack-developer-work-from-home-sataware-technologies-bengaluru-0-to-2-years-141226000331,2026-12-13,3ae9b659c25a83d1
+16,,Field Application Engineer_Wi-Fi / Bluetooth,Realtek Bangalore Private Limited,"Bengaluru, India",jobspy:naukri,,0,,Embedded C,https://www.naukri.com/job-listings-field-application-engineer-wi-fi-bluetooth-realtek-bangalore-private-limited-bengaluru-0-to-5-years-141226002249,2026-12-14,10cf6ef95847d956
