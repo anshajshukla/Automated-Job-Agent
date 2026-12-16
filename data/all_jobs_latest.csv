@@ -1,65 +1,8 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-96,Strong,AI Engineer,Siemens Healthineers,"KA, India",jobspy:indeed,,,"Deep learning, Machine learning, NLP, Pandas, Python, SQL, TensorFlow",,https://in.indeed.com/viewjob?jk=d4d0c72bd2656e9c,2026-12-16,63b53b71f900d1cb
-94,Strong,Geospatial AI & Automation Engineer,CESTA Enterprise pvt. ltd.,"KA, India",jobspy:indeed,,2,"Deep learning, FastAPI, Git, Machine learning, Python, REST, TensorFlow",PyTorch,https://in.indeed.com/viewjob?jk=fe8b05b512a277a0,2026-12-16,cbf8b8aed60df683
-91,Strong,AI / LLM Application Engineer,Karma Centre Trust Bangalore,"Bengaluru(2nd Phase JP Nagar), India",jobspy:naukri,₹6.0–15.0 LPA,2,"LLM, NLP",,https://www.naukri.com/job-listings-ai-llm-application-engineer-karma-centre-trust-bangalore-bengaluru-2-to-4-years-161226028571,2026-12-16,a5f62cf09953b1b2
-86,Strong,"AI Engineer, AI FDE",jobgether,India,ats:Lever,,,"AWS, Hugging Face, LLM, LangChain, Machine learning, NLP, Pandas, RAG, SQL, scikit-learn","Azure, GCP, GenAI, PyTorch, Spark",https://jobs.lever.co/jobgether/ab4aa767-7f2f-4033-9334-443723132f8c,2026-12-16,cf2b4e90703a353a
-79,Strong,Software Engineer-Java Full stack,Netsmart Technologies,"KA, India",jobspy:indeed,,1,"AWS, Java, REST, Spring Boot","Angular, JavaScript, React",https://in.indeed.com/viewjob?jk=84d477eec14462ac,2026-12-16,f319aac61747d4ea
-76,Strong,Data Engineer I (R-19886),dnb,Hyderabad - India,ats:Lever,,,"AWS, Agents, Embeddings, FAISS, LLM, LangChain, Python, RAG, SQL","GCP, Power BI/Tableau, Prompt engineering, Selenium/QA, ServiceNow",https://jobs.lever.co/dnb/f6a4fe79-0170-4a61-a571-372103189d70,2026-12-16,4a0ba4a58429c734
-64,Maybe,Developer Software,empower,KA Bangalore,ats:Workday,,,"AWS, CI/CD, Python, SQL","SAP, Spark",https://empower.wd12.myworkdayjobs.com/empower/job/KA-Bangalore/Developer-Software_R0061237-1,2026-12-16,e5263f6d32464cca
-64,Maybe,AI Artist - Creative,monks,Gurugram,ats:Greenhouse,,,"Agents, Payments",GenAI,https://www.monks.com/careers/6275177004/job?gh_jid=6275177004,2026-12-16,3eacf71106f93641
-64,Maybe,ML Engineer,Razorthink,"Bengaluru, India",jobspy:naukri,,2,"AWS, Machine learning","Azure, GCP",https://www.naukri.com/job-listings-ml-engineer-razorthink-bengaluru-2-to-3-years-161226919103,2026-12-16,43176f2766c4f010
-64,Maybe,Data Scientist,Razorthink,"Bengaluru, India",jobspy:naukri,,0,"Docker, Git, Hugging Face, Python, SQL",,https://www.naukri.com/job-listings-data-scientist-razorthink-bengaluru-0-to-2-years-161226919096,2026-12-16,bfeded759ee53104
-64,Maybe,Post Silicon Validation Developer,HCLTech,"KA, India",jobspy:indeed,,,"C++, Python",,https://in.indeed.com/viewjob?jk=a68f1ffe13bd28ec,2026-12-16,3b21657a1cd1f61f
-64,Maybe,Databricks Platform Engineer,Quest Global,"KA, India",jobspy:indeed,,2,"AWS, CI/CD, Docker, Git, Machine learning, Python, SQL","Kubernetes, Selenium/QA, Spark, Terraform",https://in.indeed.com/viewjob?jk=3d884648b57ee106,2026-12-16,c19bf50cd1b11173
-63,Maybe,Foundation Knowledge Graph Engineer,Capgemini Engineering,"KA, India",jobspy:indeed,,,"Agents, FAISS, LLM, Microservices, NLP, Python, RAG, REST",GenAI,https://in.indeed.com/viewjob?jk=f63ff7246e53ebc2,2026-12-16,7a739fabbe3aee00
-60,Maybe,Software Engineer 1,procore,IN - India - Bangalore,ats:Workday,,0,"Git, REST","Android/iOS, Kotlin",https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243,2026-12-16,7c7edb7da9b0b274
-55,Maybe,HPC Operations Engineer - EDA Infrastructure,NVIDIA,"KA, India",jobspy:indeed,,2,"Linux, Python",,https://in.indeed.com/viewjob?jk=2f332d0883a57e68,2026-12-16,e91d7c553697f9ef
-44,,Data Engineer,mobility,"Gurugram, Haryana",ats:Workday,,,,,https://mobility.wd503.myworkdayjobs.com/mobility/job/Gurugram-Haryana/Data-Engineer_725,2026-12-16,5195f4f19cba1ce0
-42,,Production Engineer Specialist -Data & Digitalization analyst,ABB,"Bengaluru, India",jobspy:naukri,,2,"Pandas, Python","Power BI/Tableau, SAP",https://www.naukri.com/job-listings-production-engineer-specialist-data-digitalization-analyst-abb-india-limited-bengaluru-2-to-5-years-161226030898,2026-12-16,8f52fd8ddcc731e4
-27,,Engineer Software,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/2ce2da3f-741b-46e7-a4ff-fc47cfa28000,2026-12-16,bb641967c55692c9
-24,,Contract/Billing Analyst - APJ Shift,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/1c36e586-8b7b-434a-9be2-a2ce90fc788a,2026-12-16,c7b560462c4f15e6
-24,,Virtualization Backup Engineer,veeamsoftware,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5044167101,2026-12-16,d20080de8adf093f
-24,,Data Analyst,The Glove,"Bengaluru, Gurugram, Mumbai (All Areas), India",jobspy:naukri,,1,,,https://www.naukri.com/job-listings-data-analyst-the-glove-gurugram-bengaluru-mumbai-all-areas-1-to-5-years-151226012594,2026-12-16,deeb01604ba8facc
-23,,AGM Design,weekdayworks,Delhi,ats:Lever,,,,,https://jobs.lever.co/weekdayworks/8b6f58b9-aff6-4117-af50-506677029cbf,2026-12-16,6d8dd4a3f1765e15
-22,,Solutions testing engineer,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/99008fb5-bbe5-4be7-ab6f-67ef1d625101,2026-12-16,f92da74e0e70cc99
-22,,Majors Account Executive - South India,wizinc,"Bengaluru, India",ats:Greenhouse,,,,,https://www.wiz.io/careers/job/4734401006/:title?gh_jid=4734401006,2026-12-16,365159e313baabe9
-21,,Business analyst + scrum master,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/6cd459b0-1929-45c2-8b5a-1a3f1148d73e,2026-12-16,845e6053d4ecbd6f
-21,,Kannada Language Project Contributor,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/d1908606-3e07-4dc4-a27f-2e37bc1bd9ff,2026-12-16,77f54b4aa83d200a
-21,,IT Procurement,paytm,"Noida, Uttar Pradesh",ats:Lever,,,,,https://jobs.lever.co/paytm/fdd102ff-f128-462e-b5eb-7f48984f0df3,2026-12-16,740c770961348e2c
-21,,Product Testing Specialist,ABB,"Bengaluru, India",jobspy:naukri,,2,,,https://www.naukri.com/job-listings-product-testing-specialist-abb-india-limited-bengaluru-2-to-5-years-161226033348,2026-12-16,d40ebc7cd5d7d7a8
-20,,Quality Engineer Factory/Product,alfalaval,Pune,ats:Workday,,,,,https://alfalaval.wd3.myworkdayjobs.com/alfa_laval_jobs/job/Pune/Quality-Engineer-Factory-Product_JR0050377,2026-12-16,3fb2edf32d149af9
-20,,Cost Analyst,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/fd5a008e-b118-4eeb-be87-f6f9045bb0b2,2026-12-16,58f49e8cedb0272f
-20,,Engineer Network Engineering II,verizon,"Chennai, India",ats:Workday,,,,,https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Chennai-India/Engineer-Network-Engineering-II_R-1103049-1,2026-12-16,b28f261387593466
-20,,Service Engineer,weekdayworks,India,ats:Lever,,,,,https://jobs.lever.co/weekdayworks/6c043339-8d5d-4807-abeb-133e1a3db2ef,2026-12-16,6dc9bc38292c0675
-19,,Electrical & Instrumentation Engineer,alfalaval,Pune,ats:Workday,,,,,https://alfalaval.wd3.myworkdayjobs.com/alfa_laval_jobs/job/Pune/Electrical---Instrumentation-Engineer_JR0049943,2026-12-16,dab24a6888f36f2c
-19,,Managed Services Analyst I ,globalhealthcareexchangeinc,"Hyderabad, Telangana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4753993005,2026-12-16,9979914bc06123c2
-19,,Bilingual Project Contributor (Marathi / English),jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/e89ffeb4-01c9-4c97-a04e-003bdf1147ca,2026-12-16,df3d1b5c37bb073b
-19,,Procurement Specialist,thinkahead,"Gurugram, Haryana",ats:Lever,,,,,https://jobs.lever.co/thinkahead/eff8ff5a-9cf2-49cc-85e4-0b4b5519b470,2026-12-16,9043a0841fba9234
-18,,Bilingual Project Contributor (Malayalam / English),jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/9d8e501e-fe4a-4370-a6d3-ebc24d84661a,2026-12-16,7b65f337aafcd3cd
-18,,Product Success Specialist (Remote),peoplegrove,Mumbai Metropolitan Region,ats:Lever,,,,,https://jobs.lever.co/peoplegrove/bb2ee766-a420-4fe9-bac7-fa0a41caffa5,2026-12-16,8a5112e5083ee4a3
-17,,India - DA Team Leader,issgh,"Chennai, Tamil Nadu",ats:BambooHR,,,,,https://issgh.bamboohr.com/careers/2220,2026-12-16,81bed97167209eaa
-17,,Key Account Executive - PRO,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/da4c9890-c9c3-46b0-8236-9f283e49528f,2026-12-16,864afadfc32fbfad
-17,,"Associate, Valuations",portagepointpartners,Gurgaon,ats:Lever,,,,,https://jobs.lever.co/portagepointpartners/baaa6c77-77a5-4afc-b4e3-77f76188d11c,2026-12-16,b4deaef80380a5cc
-17,,People Operations Associate,putnamassociatesllc,"Gurugram, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/putnamassociatesllc/jobs/8300272,2026-12-16,414775823423eb1a
-16,,Account Executive - Ecommerce,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/3d998c6d-fd1f-4987-94d7-5046036dcb5d,2026-12-16,53b5940ef4e2ad5e
-16,,BDM - MSP Specialist (Staffing Company),jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/3e8c347b-89ee-4011-b715-cfebc0b0e366,2026-12-16,6bccce99b6e46409
-16,,Malayalam Language Project Contributor,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/fa386ea5-376f-4bb2-a7a5-5821c342c326,2026-12-16,c1d457f970b1cc58
-16,,G&A recruiter,purestorage,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/purestorage/jobs/8484166,2026-12-16,51c5bc6a85ffb856
-16,,Account Executive - Ecommerce,brevo,"Noida, Uttar Pradesh",ats:Lever,,,,,https://jobs.lever.co/brevo/0a681206-1425-429a-91d3-a0c0669955ab,2026-12-16,0c0c72238884060b
-15,,Diagnostic Lab Administrative Virtual Assistant,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/5dc6bcba-755c-438f-ae0a-7a66e2cf48f1,2026-12-16,be9baac184d33036
-15,,Integrated Designer (Digital & Print),brandtechplus,"Mumbai, India  ",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/brandtechplus/jobs/8462609,2026-12-16,9be062def994afc9
-14,,Military Events Analyst,janes,"Bengaluru, Karnataka, India",ats:Greenhouse,,,,,https://job-boards.eu.greenhouse.io/janes/jobs/5047992101?gh_jid=5047992101,2026-12-16,f7218d1609a2a6ff
-14,,Business Development Representative,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/69eb3d99-fb93-4202-86f0-46482fdacebd,2026-12-16,5fe899b2b07f8880
-13,,Security,internationalschools,"TIPS, India, Salem",ats:Workday,,,,,https://internationalschools.wd3.myworkdayjobs.com/ispcareers/job/TIPS-India-Salem/Security_JR215222,2026-12-16,690521e9a4938090
-13,,Brazilian Subject Matter Expert in Sports,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/5a72a087-6757-42a3-b61c-9ebfdac91b12,2026-12-16,fac660881c1189ca
-13,,Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing arts / Music & Audio,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/7cb20e83-0e76-49cc-bf34-d7c7f208acc8,2026-12-16,6e64180a98f5b361
-13,,E-learning designer,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/68a71cd6-8b6c-45da-8224-c7e29feaf33d,2026-12-16,926b15af6c7a29ad
-13,,Partner Marketing Specialist,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/9e092010-be4c-457c-bfa9-8ab9e0605d04,2026-12-16,2c6067d40de793b8
-13,,People Operations Specialist,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/a333c11b-d6db-4eb8-8d9d-9421fd034757,2026-12-16,f44f04531b39242f
-13,,Shopify Product Listing and E-commerce Virtual Assistant,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/8864da74-af74-4b2a-bbcf-b8cf196a2eae,2026-12-16,55d3a10fa3a0a45d
-13,,3D Modeller ,jord,"Chennai, Tamil Nadu",ats:BambooHR,,,,,https://jord.bamboohr.com/careers/448,2026-12-16,0134e1ba3dcffee3
-13,,Photoshop Designer,madhive,Frequence India (Pune),ats:Ashby,,,,,https://jobs.ashbyhq.com/madhive/7813ff44-0c8c-4c1d-befc-b79b916b1a42,2026-12-16,0004c71904c27497
-13,,Product Specialist,phcgroup,Jaipur,ats:Workday,,,,,https://phcgroup.wd3.myworkdayjobs.com/ascensia_careers/job/Jaipur/Product-Specialist_REQ-14041-1,2026-12-16,b4890325153f57e4
-13,,Commercial Excellence & Business Analyst Water & Industrial BU,sulzer,Pune,ats:Workday,,,,,https://sulzer.wd502.myworkdayjobs.com/sulzerjobs/job/Pune/Commercial-Excellence---Business-Analyst-Water---Industrial-BU_JR106198,2026-12-16,ac0037baa0218c1e
-13,,UI UX Designer,weekdayworks,Mumbai,ats:Lever,,,,,https://jobs.lever.co/weekdayworks/9d688ad1-9b46-4f9b-a5d4-738ab7e9b8a6,2026-12-16,aa4817203b726e8e
-8,,"IT SAP Finance Specialist, ERP (FI/CO)",jobgether,India,ats:Lever,,,,SAP,https://jobs.lever.co/jobgether/edea952f-0c22-4988-9c84-7ccb05ad9f8f,2026-12-16,d3e9b0bb2d63d1c0
+91,Strong,Full Stack Developer,Fractal Analytics,"KA, India",jobspy:indeed,,,"CI/CD, FastAPI, LLM, MCP, NLP, Python, Redis","Azure, GenAI",https://in.indeed.com/viewjob?jk=eaa1ff6f7945a029,2026-12-16,389aea8784755676
+64,Maybe,Machine Learning Engineer (Data),F-Secure Corporation,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4503213689,2026-12-16,7c7545405acef313
+64,Maybe,Machine Learning Engineer,Aqilea,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4502157409,2026-12-16,f8f8916eb7ef5ae6
+53,Maybe,Fullstack Engineer,diconium group,"KA, India",jobspy:indeed,,,"CI/CD, Docker, Microservices, REST","Azure, JavaScript, Kubernetes, Node.js, React, Selenium/QA, TypeScript",https://in.indeed.com/viewjob?jk=2891b761fa018f25,2026-12-16,a593bc66735213d6
+48,Maybe,Data Analyst,MedPlus,"Bengaluru, India",jobspy:naukri,,0,"Python, SQL",,https://www.naukri.com/job-listings-data-analyst-optival-health-solutions-pvt-ltd-bengaluru-0-to-1-years-161226937380,2026-12-16,0d36b0972224575b
+35,,IN_Senior Associate_ETL Test Engineer_GCC_ Advisory_Bangalore,PwC,"KA, India",jobspy:indeed,,,"AWS, Python","Airflow, Azure, Selenium/QA",https://in.indeed.com/viewjob?jk=2fed7a15a7d4af3b,2026-12-16,cfc25caaadc7b0a5
+33,,Engineer,Arm,"KA, India",jobspy:indeed,,,,,https://in.indeed.com/viewjob?jk=f6ab14fa43d42991,2026-12-16,fec3d31d6bd0a392
