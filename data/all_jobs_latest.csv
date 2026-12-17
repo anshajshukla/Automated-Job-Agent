@@ -1,8 +1,56 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-91,Strong,Full Stack Developer,Fractal Analytics,"KA, India",jobspy:indeed,,,"CI/CD, FastAPI, LLM, MCP, NLP, Python, Redis","Azure, GenAI",https://in.indeed.com/viewjob?jk=eaa1ff6f7945a029,2026-12-16,389aea8784755676
-64,Maybe,Machine Learning Engineer (Data),F-Secure Corporation,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4503213689,2026-12-16,7c7545405acef313
-64,Maybe,Machine Learning Engineer,Aqilea,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4502157409,2026-12-16,f8f8916eb7ef5ae6
-53,Maybe,Fullstack Engineer,diconium group,"KA, India",jobspy:indeed,,,"CI/CD, Docker, Microservices, REST","Azure, JavaScript, Kubernetes, Node.js, React, Selenium/QA, TypeScript",https://in.indeed.com/viewjob?jk=2891b761fa018f25,2026-12-16,a593bc66735213d6
-48,Maybe,Data Analyst,MedPlus,"Bengaluru, India",jobspy:naukri,,0,"Python, SQL",,https://www.naukri.com/job-listings-data-analyst-optival-health-solutions-pvt-ltd-bengaluru-0-to-1-years-161226937380,2026-12-16,0d36b0972224575b
-35,,IN_Senior Associate_ETL Test Engineer_GCC_ Advisory_Bangalore,PwC,"KA, India",jobspy:indeed,,,"AWS, Python","Airflow, Azure, Selenium/QA",https://in.indeed.com/viewjob?jk=2fed7a15a7d4af3b,2026-12-16,cfc25caaadc7b0a5
-33,,Engineer,Arm,"KA, India",jobspy:indeed,,,,,https://in.indeed.com/viewjob?jk=f6ab14fa43d42991,2026-12-16,fec3d31d6bd0a392
+94,Strong,AI/ML Engineer,capco,India,ats:Greenhouse,,,"Agents, CI/CD, Embeddings, FAISS, FastAPI, LLM, LangChain, Machine learning, NLP, Payments, Python, RAG","GCP, GenAI, MLOps, Ruby",https://job-boards.greenhouse.io/capco/jobs/8242597,2026-12-16,cd782f65456a677d
+64,Maybe,Data Engineer I - Third Party Data Integration,factset,"Hyderabad, IND",ats:Workday,,2,"Agents, Pandas, Python, SQL",,https://factset.wd108.myworkdayjobs.com/factsetcareers/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995,2026-12-16,e113945f02d17331
+64,Maybe,Java Backend + Power BI Developer - Pune/Vadodara,capco,India - Pune,ats:Greenhouse,,2,"AWS, CI/CD, Git, Java, Microservices, Payments, REST, SQL, Spring Boot","Angular, Azure, GCP, JavaScript, Power BI/Tableau, React",https://job-boards.greenhouse.io/capco/jobs/8486970,2026-12-16,9b0418903b62c324
+64,Maybe,Mid Software Engineer – Power BI & Frontend Analytics - Pune/Vadodara,capco,India - Pune,ats:Greenhouse,,2,"CI/CD, Java, Payments, REST, SQL, Spring Boot","Angular, Azure, JavaScript, Power BI/Tableau, React, TypeScript",https://job-boards.greenhouse.io/capco/jobs/8487143,2026-12-16,d43fd856325d73ef
+64,Maybe,Software Engineer Level 2,Zebra Technologies,"KA, India",jobspy:indeed,,2,"CI/CD, Git, Java, Linux, REST","Android/iOS, Kotlin",https://in.indeed.com/viewjob?jk=2d2fd6dbe4ee121c,2026-12-16,2e689694cde42d60
+64,Maybe,Machine Learning Engineer,Experity,Greater Bengaluru Area,jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4503434720,2026-12-17,4bc7c2ee9c635237
+64,Maybe,ML Engineer,Credit Saison India,Greater Bengaluru Area,jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4501652605,2026-12-17,4de473b03985fef2
+63,Maybe,SW Engineer,Visa,"KA, India",jobspy:indeed,,2,"Git, Java, Kafka, Linux, Machine learning, Payments, Redis, SQL","Airflow, Scala, Spark",https://in.indeed.com/viewjob?jk=83ba3b85063d54a1,2026-12-17,624c25d54105bd65
+57,Maybe,Full Stack Developer(MEAN Stack),Cambium Networks,"Bengaluru, India",jobspy:naukri,,2,,,https://www.naukri.com/job-listings-full-stack-developer-mean-stack-cambium-networks-bengaluru-2-to-5-years-171226914832,2026-12-17,0594aa07d785834e
+55,Maybe,"Business Analyst, Delivery CX, CFX DeX",Amazon.com,"KA, India",jobspy:indeed,,2,"Python, SQL",,https://in.indeed.com/viewjob?jk=8b270f8afd59c703,2026-12-17,cfec1834ee4677d2
+54,Maybe,Data Scientist-Advanced Analytics,IBM,"Bengaluru, India",jobspy:naukri,,,,,https://www.naukri.com/job-listings-data-scientist-advanced-analytics-ibm-india-pvt-limited-bengaluru-20-to-22-years-171226919737,2026-12-17,5e04928223a2ffe8
+51,Maybe,AI Engineer,Innova ESI,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4503434660,2026-12-17,534a797b7ee0e752
+51,Maybe,AI Engineer,R Systems,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4503438745,2026-12-17,dcf21d41f2d9e718
+51,Maybe,"Applied AI Engineer, Voice & TTS",EloElo,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4502322721,2026-12-17,2fa8d2b8e6f5996e
+51,Maybe,AI Engineer,Siemens Healthineers,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4501639638,2026-12-17,57a3751d86e7cc07
+50,Maybe,"Applied AI Engineer, Agent Systems",EloElo,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4502314980,2026-12-17,0320f8fefadce2fc
+46,Maybe,Software Engineer,Employia,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4502167998,2026-12-16,db1fd3b646b444f0
+42,,Video Annotators: Paid Task On AI Training Data,terac,India,ats:Ashby,,,,"Computer vision, Selenium/QA",https://jobs.ashbyhq.com/terac/3d1ec70e-308b-4e2b-a117-b735c3e96fab,2026-12-16,31db9510834b3496
+36,,Electrical Engineer,Applied Materials,"KA, India",jobspy:indeed,,2,,,https://in.indeed.com/viewjob?jk=d19158c60ec20e4d,2026-12-17,df8a01a85f1fc7fd
+36,,IQVIA- Fullstack (Mern Developer),Naukri E-hire,India,jobspy:naukri,,2,,"Node.js, React",https://www.naukri.com/job-listings-iqvia-fullstack-mern-developer-naukri-e-hire-bengaluru-2-to-4-years-171226013152,2026-12-17,d05af3845ba57127
+35,,"Field Engineer, India",SpaceX_Global,"KA, India",jobspy:indeed,,,,,https://in.indeed.com/viewjob?jk=3fbad2b5b7127822,2026-12-17,1c9b018f3982cc73
+30,,QA Developer II - Toro Technology Center India,ttc,"Pune, IN",ats:Workday,,,,Selenium/QA,https://ttc.wd1.myworkdayjobs.com/toro_external_careers/job/Pune-IN/QA-Developer-II---Toro-Technology-Center-India_JR17993,2026-12-16,8bd4d74902db87e5
+28,,Presales Engineer/ Solution Engineer – South India (Chennai/Bangalore),opswat,India,ats:Greenhouse,,,,,https://www.opswat.com/jobs/4765014005?gh_jid=4765014005,2026-12-16,f8d1950f553d8628
+26,,Cloud DevOps Engineer,snowflake,IN-Pune,ats:Ashby,,,,,https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67,2026-12-16,7e12d0ed9ca5dd4b
+25,,Presales Engineer/ Solution Engineer – East India (Kolkata),opswat,India,ats:Greenhouse,,,,,https://www.opswat.com/jobs/4765009005?gh_jid=4765009005,2026-12-16,f9155212f78261cd
+25,,Tendering Engineer,sulzer,Pune,ats:Workday,,,,,https://sulzer.wd502.myworkdayjobs.com/sulzerjobs/job/Pune/Tendering-Engineer_JR105656-1,2026-12-16,0dee4e4e922de817
+22,,CX Product Operations Analyst,ethoslife,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/ethoslife/jobs/8737402002,2026-12-16,737497a829863c03
+22,,Oracle Applications Security Analyst,northpointtechnology,"Pune, Maharashtra, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/northpointtechnology/jobs/8896292002,2026-12-16,f934ef1ecbdb5b29
+22,,Cloud Security Engineer,techwave,"Hyderabad, Telangana",ats:Workday,,,,,https://techwave.wd108.myworkdayjobs.com/techwave_careers/job/Hyderabad-Telangana/Cloud-Security-Engineer_TW-1559,2026-12-16,6b624ecbedbfc894
+22,,BA/PM_Loans,capco,India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/capco/jobs/8059265,2026-12-16,77740d9d7913ffa2
+22,,Sustainable Finance & Transition (GCB6),capco,India - Bengaluru,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/capco/jobs/8441668,2026-12-16,b9498af13e1d044b
+21,,US IT Recruiter – Hardware Recruiting,phizenix,Remote (India),ats:Greenhouse,,,,,https://job-boards.greenhouse.io/phizenix/jobs/5511840008,2026-12-16,810487f335543eda
+21,,PCIe Verification Engineer,broadcom,IND-Pune EON Kharadi Infrastructure,ats:Workday,,,,,https://broadcom.wd1.myworkdayjobs.com/external_career/job/IND-Pune-EON-Kharadi-Infrastructure/PCIe-Verification-Engineer_R028204-2,2026-12-16,06f334fad1adf014
+20,,Systems Engineer - Windows team,factset,"India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,",ats:Workday,,,,,https://factset.wd108.myworkdayjobs.com/factsetcareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Systems-Engineer---Windows-team_R33925,2026-12-16,0e15f8870075ca3d
+20,,Digital CSM,bazaarvoice,Bengaluru,ats:Lever,,,,,https://jobs.lever.co/bazaarvoice/fd653c51-2823-4f48-9060-bd8cd5c0d385,2026-12-16,c778ac74d8655c4f
+20,,Technical Analyst,capco,India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/capco/jobs/8484378,2026-12-16,c2066b90fdbbc43d
+19,,"Associate Researcher, Heavy-Duty Vehicles   ",icct,"New Delhi, India",ats:BambooHR,,,,,https://icct.bamboohr.com/careers/448,2026-12-16,8d70a4ba53f9c7a1
+18,,Spec Client Service Management,empower,KA Bangalore,ats:Workday,,,,,https://empower.wd12.myworkdayjobs.com/empower/job/KA-Bangalore/Spec-Client-Service-Management_R0063982,2026-12-16,0b4eb5616f1a27c2
+18,,Netskope DLP Specialist,techwave,"Hyderabad, Telangana",ats:Workday,,,,,https://techwave.wd108.myworkdayjobs.com/techwave_careers/job/Hyderabad-Telangana/Netskope-DLP-Specialist_TW-1764,2026-12-16,2ed14ee7b76cce0e
+17,,Finance Specialist,instawork,"Bengaluru, Karnataka, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/instawork/jobs/4654897006,2026-12-16,3430362943dc035e
+17,,Security Analyst,uvcyber,Bengaluru,ats:Lever,,,,,https://jobs.lever.co/uvcyber/259f5f18-c69e-4dc6-97d4-6740a2c882bb,2026-12-16,28dd796f5c63e60f
+16,,Operations Representative - Onboarding & Compliance,deliveroo,"Hyderabad, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/deliveroo/jobs/8206615,2026-12-16,0e8cbf96e8526bb8
+15,,Spec Service Installation & Maintenance-1,empower,KA Bangalore,ats:Workday,,,,,https://empower.wd12.myworkdayjobs.com/empower/job/KA-Bangalore/Spec-Service-Installation---Maintenance-1_R0063981,2026-12-16,41f7ffac3f6edce7
+15,,GM - Project Commercial,weekdayworks,Gurugram,ats:Lever,,,,,https://jobs.lever.co/weekdayworks/fbdf0bd1-c2a3-4c0f-9858-34f8d9dcae58,2026-12-16,d811bb69ace7f4da
+15,,Account Executive - E-commerce,brevo,"Noida, Uttar Pradesh",ats:Lever,,,,,https://jobs.lever.co/brevo/0a681206-1425-429a-91d3-a0c0669955ab,2026-12-16,cd1f2ff21856f755
+15,,BA - Reg Reporting,capco,India - Bengaluru,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/capco/jobs/8491674,2026-12-16,476c0e26836d8b2c
+15,,CRED store- growth and traffic,cred,bengaluru,ats:Lever,,,,,https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d,2026-12-16,654133ad7fe646e8
+14,,"Named Account Executive - TTH, Aviation",salesforce,India - Gurgaon,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Gurgaon/Named-Account-Executive---TTH--Aviation_JR371843,2026-12-16,ac6e2657354666c3
+13,,Security Operations Centre Specialist II,deliveroo,"Hyderabad, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/deliveroo/jobs/8206102,2026-12-16,901061b9a2f059e3
+13,,"Global People Operations, Compliance & Mobility Specialist",okta,Bengaluru,ats:Greenhouse,,,,,https://www.okta.com/company/careers/job-listing/?gh_jid=8354832,2026-12-16,a6454e0840bbdd10
+13,,Manger - DDRC - Quality,piramalpharma,"Mumbai, MH",ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Mumbai-MH/Manger---DDRC---Quality_R00004118,2026-12-16,803744755a07af21
+13,,Purchase Executive,rehlko,Pune,ats:Workday,,,,,https://rehlko.wd12.myworkdayjobs.com/reh/job/Pune/Purchase-Executive_R05311,2026-12-16,2c50965ec9d3557f
+13,,Content Marketer ,signoz,India,ats:Ashby,,,,,https://jobs.ashbyhq.com/signoz/8ea1418c-4ece-47b8-aa6f-855c9539e2b1,2026-12-16,74441fe60463bf40
+13,,"Consultant I, Ping Identity",cyderes,"Bengaluru, Karnataka",ats:Lever,,,,,https://jobs.lever.co/cyderes/a73fab19-b372-430e-a7ca-b6de850d33f2,2026-12-16,0b9aba0f49fad66d
+10,,Salesforce Automation Testing,AXA Global Business Services,"Bengaluru, Pune, India",jobspy:naukri,,2,,Salesforce,https://www.naukri.com/job-listings-salesforce-automation-testing-axa-global-business-services-pune-bengaluru-2-to-7-years-171226019032,2026-12-17,c71057c82c07b748
