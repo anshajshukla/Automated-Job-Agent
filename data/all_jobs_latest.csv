@@ -1,30 +1,5 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-64,Maybe,"AI / ML Engineer (Machine Learning, Generative AI, 2-4 yrs)",Archer,"Bengaluru, Karnataka, India",jobspy:linkedin,,2,Machine learning,GenAI,https://www.linkedin.com/jobs/view/4503392722,2026-12-20,62b6a847daa8a83e
-64,Maybe,"LLM Model Developer (AI Agents & Workflow Integration, Machine Learning, 2-4 yrs)",Archer,"Bengaluru, Karnataka, India",jobspy:linkedin,,2,"Agents, LLM, Machine learning, NLP",,https://www.linkedin.com/jobs/view/4503398476,2026-12-20,672bc30b0e36bd92
-53,Maybe,Forward Deployed Engineer – AI & Full Stack | AWS | NVIDIA GPU | DevSecOps | Remote,AppXcess Technologies,"Bengaluru, Karnataka, India",jobspy:linkedin,,,AWS,,https://www.linkedin.com/jobs/view/4503386406,2026-12-19,20845bd951a9418c
-51,Maybe,AI INTEGRATION ENGINEER L3,Wipro,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4504389212,2026-12-20,d9b94298a3c49ad8
-49,Maybe,"MLE/MLOps, OOPs Python, Data Bricks,Azure/GCP, Fast API",Infosys,"Bengaluru East, Karnataka, India",jobspy:linkedin,,,Python,"Azure, GCP, MLOps",https://www.linkedin.com/jobs/view/4503386814,2026-12-20,cfd0f7b42a6aaede
-48,Maybe,AI Co-Founder – Research & Engineering,Archle Labs,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4503392745,2026-12-20,55fe8e7302469de7
-47,Maybe,Full Stack Engineer,Scoutit,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4503397553,2026-12-20,729d739882b3967e
-45,Maybe,AI Adoption & Engineering Productivity,Quest Global,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4503605184,2026-12-20,4f9e7f31fb5742ce
-26,,Network Operation Engineer - AMRS Based Shift,picoquantitativetrading,Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4735149006,2026-12-19,fdf1203e16376e56
-25,,QE Engineer,omnidian,Bangalore,ats:Lever,,,,,https://jobs.lever.co/omnidian/4c98d369-2cc4-41e9-b002-094f45e04249,2026-12-19,0e95eb4c495b2ea3
-25,,Network Operation Engineer - APAC Based Shift,picoquantitativetrading,Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4735419006,2026-12-19,c2a7e5bc0de7f25d
-24,,Real Time Analyst - (RTA),doordashindia,"Hyderabad, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/doordashindia/jobs/8495558,2026-12-19,773cf1860ad4c65d
-23,,Network Operation Engineer - EMEA Based Shift,picoquantitativetrading,Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4735416006,2026-12-19,edefe75c6798cac3
-23,,Quant Analytics Associate,JPMorganChase,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4504380471,2026-12-19,83d7089cf1d9b7fb
-22,,Associate - Enterprise Risk Management,groww,"Bengaluru, India",ats:Greenhouse,,,,,https://job-boards.eu.greenhouse.io/groww/jobs/5079986101,2026-12-19,5955c79ff14825df
-22,,Infrastructure Engineer,picoquantitativetrading,Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4736443006,2026-12-19,ffe51ba388e0891d
-22,,Network Implementation Engineer,picoquantitativetrading,Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4735111006,2026-12-19,ef372d4eba415002
-22,,"Associate, Search, Media Delivery and Operations, India",wppmedia,"Gurgaon, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/wppmedia/jobs/5484452008,2026-12-19,8558e0f08b669418
-21,,Review Associate - India,disco,Gurugram,ats:Greenhouse,,,,,https://www.csdisco.com/careers-listing?gh_jid=8805651002,2026-12-19,cd1cd621194bb8ca
-21,,Network Operation Engineer ,picoquantitativetrading,Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4735110006,2026-12-19,2707b9517da56c2d
-21,,Network Operations Engineer ,picoquantitativetrading,Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4735116006,2026-12-19,96b66b355cc7248a
-21,,"Supervisor II, Software Engineering",Cargill,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4502805145,2026-12-19,3ec31e4cf1965473
-20,,Talent Acquistion Partner (GTM),g2,Bengaluru,ats:Ashby,,,,,https://jobs.ashbyhq.com/g2/94362fe3-02e1-4b2b-ab92-1716db4de3ec,2026-12-19,27293a4422626d46
-19,,"Advanced Analytics (AA&I) and Innovation, Associate, Technical Specialist",Morgan Stanley,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4503394633,2026-12-20,d28cfeec7913ef6c
-18,,User Access Certification Analyst,point72,India,ats:Greenhouse,,,,,https://boards.greenhouse.io/point72/jobs/8985354002?gh_jid=8985354002,2026-12-19,6f4821f2e03dc7e8
-17,,Hardware Lab Technician,netradyne,"Bengaluru, Karnataka, India",ats:Greenhouse,,,,,https://www.netradyne.com/company/careers?gh_jid=4765022005,2026-12-19,c914ae3cf38b16d7
-16,,Orders & Installed Base Specialist,rubrik,Bangalore,ats:Greenhouse,,,,,https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525,2026-12-19,0f7f0a6416167211
-15,,Ledger SME-Chart Of Accounts,capco,India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/capco/jobs/8497846,2026-12-19,5937c2ee31e77cbb
-14,,Copy Supervisor ,oliverseapac,"Mumbai, India  ",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/oliverseapac/jobs/8429285,2026-12-19,a498490c5eb7e2b7
+60,Maybe,"Embedded Software Engineer-C++, (Qt/QML)",Orcapod Consulting Services,"Bengaluru, India",jobspy:naukri,,2,C++,Embedded C,https://www.naukri.com/job-listings-embedded-software-engineer-c-qt-qml-orcapod-consulting-services-bengaluru-2-to-5-years-201226006342,2026-12-20,a160e10bbef560e3
+53,Maybe,AI Customer Engineer,Cognizant,"Bangalore Rural, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4415964199,2026-12-20,765436607904c64e
+48,Maybe,AI Automation Specialist,Nokia,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4477381135,2026-12-20,32d9ba4839ebfa3c
+36,,Gen AI Developer,Flexiple,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,GenAI,https://www.linkedin.com/jobs/view/4504501779,2026-12-20,902ee58b158eb7c5
