@@ -23,10 +23,12 @@ import collector as c
 
 log = logging.getLogger("assist")
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
-GH_MODEL = os.environ.get("GH_MODEL", "openai/gpt-4.1")  # GitHub Models: free with the workflow's GITHUB_TOKEN
-MAX_PACKS = int(os.environ.get("MAX_PACKS", "15"))  # per run; keeps API cost to a few cents
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_GAP = float(os.environ.get("GROQ_GAP", "60"))  # seconds between calls: the 8k tokens/minute cap fits one pack
+MAX_PACKS = int(os.environ.get("MAX_PACKS", "15"))  # per run; two runs a day fit Groq's daily token cap
 FOLLOW_UP_DAYS, NO_REPLY_DAYS = 7, 21
-DESC_CHARS = {"claude": 12000, "github": 9000}  # GitHub Models' free tier caps input at about 8k tokens
+DESC_CHARS = {"claude": 12000, "groq": 9000}  # keeps one Groq request under the per-minute token cap
 PACK_HEADING, PREP_HEADING = "Application pack", "Interview prep"
 
 RULES = """Rules:
@@ -75,28 +77,43 @@ JSON keys:
 
 
 def backend():
-    """(name, key): Claude if ANTHROPIC_API_KEY is set, else GitHub Models via GITHUB_TOKEN (free), else None."""
+    """(name, key): Claude if ANTHROPIC_API_KEY is set, else Groq (free plan) via GROQ_API_KEY, else None."""
     if os.environ.get("ANTHROPIC_API_KEY"):
         return "claude", os.environ["ANTHROPIC_API_KEY"]
-    if os.environ.get("GITHUB_TOKEN"):
-        return "github", os.environ["GITHUB_TOKEN"]
+    if os.environ.get("GROQ_API_KEY"):
+        return "groq", os.environ["GROQ_API_KEY"]
     return None, None
 
 
-def llm(prompt, key, kind="github"):
+_last_groq_call = None
+
+
+def pace():
+    """Space Groq calls out so the per-minute token cap is not hit."""
+    global _last_groq_call
+    if _last_groq_call is not None:
+        time.sleep(max(0, GROQ_GAP - (time.monotonic() - _last_groq_call)))
+    _last_groq_call = time.monotonic()
+
+
+def llm(prompt, key, kind="groq"):
     for attempt in range(3):
         if kind == "claude":
             r = requests.post("https://api.anthropic.com/v1/messages", timeout=120, json={
                 "model": MODEL, "max_tokens": 2500, "messages": [{"role": "user", "content": prompt}]},
                 headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         else:
-            r = requests.post("https://models.github.ai/inference/chat/completions", timeout=120, json={
-                "model": GH_MODEL, "max_tokens": 2500, "temperature": 0.3, "messages": [{"role": "user", "content": prompt}]},
-                headers={"Authorization": f"Bearer {key}", "Accept": "application/vnd.github+json"})
+            pace()
+            r = requests.post(GROQ_URL, timeout=120, json={
+                "model": GROQ_MODEL, "max_completion_tokens": 3000, "temperature": 0.3, "reasoning_effort": "low",
+                "response_format": {"type": "json_object"}, "messages": [{"role": "user", "content": prompt}]},
+                headers={"Authorization": f"Bearer {key}"})
         if r.status_code in (429, 500, 502, 503, 529):
-            if r.status_code == 429 and attempt == 2:
+            wait = float(r.headers.get("Retry-After", 0)) or 15 * (attempt + 1)
+            # a long Retry-After means the daily cap: stop instead of sleeping past the job's time limit
+            if r.status_code == 429 and (attempt == 2 or wait > 300):
                 raise DailyLimit(r.text[:200])
-            time.sleep(float(r.headers.get("Retry-After", 0)) or 15 * (attempt + 1))
+            time.sleep(wait)
             continue
         r.raise_for_status()
         d = r.json()
@@ -168,17 +185,28 @@ def write(h, page_id, props=None, blocks=None):
     time.sleep(0.35)
 
 
-def make_packs(h, key, cv, kind="github"):
+def newest_best(pg):
+    """Sort key: latest posting first, then highest match."""
+    pr = pg["properties"]
+    posted = (pr.get("Posted", {}).get("date") or {}).get("start") or pg.get("created_time", "")
+    return posted[:10], pr.get("Match %", {}).get("number") or 0
+
+
+def make_packs(h, key, cv, kind="groq"):
     flt = {"and": [{"property": "Tier", "select": {"equals": "Strong"}},
                    {"property": "Status", "status": {"equals": "New"}},
                    {"property": "Pack", "select": {"is_empty": True}}]}
-    cards = [card(p) for p in c.notion_query(h, flt)][:MAX_PACKS]
-    done = 0
+    pages = sorted(c.notion_query(h, flt), key=newest_best, reverse=True)
+    cards = [card(p) for p in pages]
+    done = tried = failed = 0
     for j in cards:
+        if tried >= MAX_PACKS:
+            break
         desc = c.page_text(h, j["id"])
         if len(desc) < 300:
             log.info("pack: skip '%s' at %s (no description saved)", j["title"], j["company"])
             continue
+        tried += 1
         prompt = PACK_PROMPT.format(cv=cv, desc=desc[:DESC_CHARS[kind]], rules=RULES, **j)
         try:
             d = llm(prompt, key, kind)
@@ -186,21 +214,24 @@ def make_packs(h, key, cv, kind="github"):
                 d = llm(prompt + f"\nYour previous answer claimed things not in the CV: {bad}. Remove them.", key, kind)
                 if bad := unsupported(d, cv):
                     log.warning("pack: '%s' at %s dropped, still claims %s", j["title"], j["company"], bad)
+                    failed += 1
                     continue
         except DailyLimit:
             log.warning("pack: model's daily limit reached; the rest wait for the next run")
             break
         except Exception as e:
             log.warning("pack: '%s' at %s failed: %s", j["title"], j["company"], e)
+            failed += 1
             continue
         words = d.pop("referral_search", "software engineer")
         write(h, j["id"], blocks=as_blocks(PACK_HEADING, d),
               props={"Pack": {"select": {"name": "Ready"}}, "Referral search": {"url": referral_url(j["company"], words)}})
         done += 1
-    log.info("packs: %d written (%d Strong cards waiting)", done, len(cards))
+    log.info("packs: %d written, %d failed (%d Strong cards waiting)", done, failed, len(cards))
+    return done, failed
 
 
-def make_prep(h, key, cv, kind="github"):
+def make_prep(h, key, cv, kind="groq"):
     flt = {"and": [{"property": "Status", "status": {"equals": "Interview"}},
                    {"property": "Prep", "select": {"is_empty": True}}]}
     for j in map(card, c.notion_query(h, flt)):
@@ -247,13 +278,14 @@ def main():
         return
     kind, key = backend()
     if not key:
-        log.warning("no model key (ANTHROPIC_API_KEY or GITHUB_TOKEN): skipping packs and interview prep")
-        return
-    log.info("writing with %s", MODEL if kind == "claude" else GH_MODEL)
+        sys.exit("no model key: add GROQ_API_KEY (or ANTHROPIC_API_KEY) to the repository's Actions secrets")
+    log.info("writing with %s", MODEL if kind == "claude" else GROQ_MODEL)
     cv = open("resume.txt").read()
-    make_packs(h, key, cv, kind)
+    done, failed = make_packs(h, key, cv, kind)
     if "--packs" not in args:
         make_prep(h, key, cv, kind)
+    if failed and not done:  # turn the run red instead of failing quietly
+        sys.exit(f"packs: all {failed} attempts failed; see the warnings above")
 
 
 if __name__ == "__main__":

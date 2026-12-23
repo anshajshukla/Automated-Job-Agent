@@ -35,7 +35,7 @@ def page(pid, status, desc_len=400):
 def test_packs_skip_cards_without_description(monkeypatch):
     monkeypatch.setattr(a.c, "notion_query", lambda h, f: [page("1", "New"), page("2", "New")])
     monkeypatch.setattr(a.c, "page_text", lambda h, pid: "x" * 500 if pid == "1" else "")
-    monkeypatch.setattr(a, "llm", lambda p, k, kind="github": {"cover_note": "hi", "referral_search": "ml engineer"})
+    monkeypatch.setattr(a, "llm", lambda p, k, kind="groq": {"cover_note": "hi", "referral_search": "ml engineer"})
     writes = []
     monkeypatch.setattr(a, "write", lambda h, pid, props=None, blocks=None: writes.append((pid, props)))
     a.make_packs({}, "k", "cv")
@@ -68,8 +68,23 @@ def test_pack_retries_then_drops_invented_claims(monkeypatch):
     monkeypatch.setattr(a.c, "notion_query", lambda h, f: [page("1", "New")])
     monkeypatch.setattr(a.c, "page_text", lambda h, pid: "x" * 500)
     calls = []
-    monkeypatch.setattr(a, "llm", lambda p, k, kind="github": calls.append(p) or {"cover_note": "Led a 40% cost cut"})
+    monkeypatch.setattr(a, "llm", lambda p, k, kind="groq": calls.append(p) or {"cover_note": "Led a 40% cost cut"})
     writes = []
     monkeypatch.setattr(a, "write", lambda *x, **k: writes.append(x))
     a.make_packs({}, "k", CV)
     assert len(calls) == 2 and "40%" in calls[1] and writes == []
+
+
+def test_packs_go_newest_first_and_report_failures(monkeypatch):
+    old, new = page("old", "New"), page("new", "New")
+    old["properties"]["Posted"] = {"date": {"start": "2026-10-01"}}
+    new["properties"]["Posted"] = {"date": {"start": "2026-12-01"}}
+    monkeypatch.setattr(a.c, "notion_query", lambda h, f: [old, new])
+    seen = []
+    monkeypatch.setattr(a.c, "page_text", lambda h, pid: seen.append(pid) or "x" * 500)
+
+    def boom(*x, **k):
+        raise ValueError("bad reply")
+
+    monkeypatch.setattr(a, "llm", boom)
+    assert a.make_packs({}, "k", "cv") == (0, 2) and seen == ["new", "old"]
