@@ -1,75 +1,11 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-64,Maybe,Java Backend Engineer,mymoose,India - Pune,ats:Workday,,,Java,,https://mymoose.wd1.myworkdayjobs.com/careers/job/India---Pune/Java-Backend-Engineer_R12707,2026-12-25,355911aa414d33f1
-63,Maybe,Fullstack Python Developer,Prais It Solutions,"Bengaluru, Pune, Delhi / NCR, India",jobspy:naukri,,2,"PostgreSQL, Python","JavaScript, React",https://www.naukri.com/job-listings-fullstack-python-developer-prais-it-solutions-pune-bengaluru-delhi-ncr-2-to-7-years-261226004108,2026-12-26,3dde75c67126bc09
-60,Maybe,Python Backed Engineer - Integrations,mymoose,India - Pune,ats:Workday,,,Python,,https://mymoose.wd1.myworkdayjobs.com/careers/job/India---Pune/Senior-Software-Engineer---Integrations--Python-_R12708,2026-12-25,ba81df157075f775
-55,Maybe,Python Developer,Weekday AI,"Gurugram, HR, India",ats:Workable,,,Python,,https://apply.workable.com/j/FF876B9B1D,2026-12-25,0cd103b918c787b2
-51,Maybe,AI Engineer,Weekday AI,"Mumbai, MH, India",ats:Workable,,,,,https://apply.workable.com/j/D6236F53B4,2026-12-25,0eb17a698999f903
-51,Maybe,AI Research Scientist (TFMs),Lexsi Labs,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4505279350,2026-12-26,2d67dc7fa7b47fb6
-49,Maybe,Software Engineer – Mainframe AVP,barclays,"Pune, Gera Commerzone SEZ",ats:Workday,,,,,https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---Mainframe-AVP_JR-0000144479-1,2026-12-25,5042d01b6d79ea0b
-47,Maybe,"Post Doctoral Fellows – AI-Driven Medical Imaging, Computational Oncology, Multi-Modal Healthcare AI @ Bengaluru",Amrita Vishwa Vidyapeetham,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4504700176,2026-12-26,797162ddb6828821
-46,Maybe,Data & AI Scientist,lbg,Hyderabad Knowledge Park Tower 2,ats:Workday,,,,,https://lbg.wd3.myworkdayjobs.com/lloyds_technology_centre/job/Hyderabad-Knowledge-Park-Tower-2/Data---AI-Scientist_168280,2026-12-25,90ae508a586a82f4
-46,Maybe,Power Platform Developer,lbg,Hyderabad Knowledge Park Tower 2,ats:Workday,,,,,https://lbg.wd3.myworkdayjobs.com/lloyds_technology_centre/job/Hyderabad-Knowledge-Park-Tower-2/Power-Platform-Developer_167442-1,2026-12-25,8d260dfe830c74a8
-43,,Dotnet Developer,unisys,"Bangalore, KA, India",ats:Workday,,,,,https://unisys.wd5.myworkdayjobs.com/external/job/Bangalore-KA-India/Dotnet-Developer_REQ576879,2026-12-25,d9174353ca0079da
-42,,Integration Developer - Workday and HR Technology,unisys,"Bangalore, KA, India",ats:Workday,,,,,https://unisys.wd5.myworkdayjobs.com/external/job/Bangalore-KA-India/Integration-Developer---Workday-and-HR-Technology_REQ576764,2026-12-25,93b1ff187920822b
-42,,AIML Cloud Developer,Scoutit,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4505290189,2026-12-26,15a2e2aa81197509
-41,,Control & Protection Software Engineer - HVDC Services,hitachi,"Chennai, Tamil Nadu, India",ats:Workday,,,,,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Control---Protection-Warranty-Engineer---HVDC-Services_R0135786-1,2026-12-25,a9fbdf4bc5ba5444
-40,,AADC-Industry & Function-AI & Data-Product Engineering-Consultant,Foundrings LLP,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4506380075,2026-12-25,f668db78f3421bbd
-39,,AADC-Industry & Function-AI & Data-Product Engineering-Consultant 12,Foundrings LLP,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4506368581,2026-12-25,db1eefcbe8660216
-38,,Dialogflow CX Developer,Weekday AI,"Chennai, TN, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/BE32EF3CB7,2026-12-25,09c31ae0615ec214
-37,,Mendix Developer,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/5A20B971F3,2026-12-25,5afbc6dc05091186
-36,,Data Engineer (Azure),RapidBrains,Greater Bengaluru Area,jobspy:linkedin,,,,Azure,https://www.linkedin.com/jobs/view/4505269626,2026-12-26,9cfde5a0b35d9162
-29,,Android Developer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,Android/iOS,https://apply.workable.com/j/E1CBF91F45,2026-12-25,826ede81ea186350
-28,,DevOps Engineer,Weekday AI,"Chennai, TN, India",ats:Workable,,,,,https://apply.workable.com/j/96E813F7B4,2026-12-25,17b407d3c2dfab48
-27,,"Solutions Engineer Management (India, Delhi, Remote)",jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/5bceafb0-4212-4ffe-bf96-22ec1e61b15c,2026-12-25,e58ed8f45cd087f2
-27,,SW Application Development Engineer,mavenir,"Bangalore, India",ats:Workday,,,,,https://mavenir.wd1.myworkdayjobs.com/mavenir_careers/job/Bangalore-India/SW-Application-Development-Engineer_R0015890,2026-12-25,b0689918dbacfa1d
-26,,Supply Analysts,lbg,Hyderabad Knowledge Park Tower 2,ats:Workday,,,,,https://lbg.wd3.myworkdayjobs.com/lloyds_technology_centre/job/Hyderabad-Knowledge-Park-Tower-2/Supply-Analysts_168207,2026-12-25,2dd9b54f2f6571ce
-26,,Associate Engineer - BPS,Babcock Power APAC Pvt. Ltd.,"Chennai, TN, India",ats:Workable,,,,,https://apply.workable.com/j/DFD4C9C5C8,2026-12-25,343541b411319593
-25,,Performance Tester - BMC (Freelancer),Input Zero Technologies,"Gurgaon, UP, India",ats:Workable,,,,,https://apply.workable.com/j/68F757A32B,2026-12-25,a6e1673faf922f70
-24,,"Engineer, Computer Software Assurance",jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/bf640e1e-b187-461e-b5a8-369d33f14f92,2026-12-25,530ea1debdcf4b2b
-23,,Financial Risk Intelligence Analyst,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/A46CFF1CB0,2026-12-25,cf2276dc76738db3
-23,,Oracle Fusion HCM Consultant,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/E1F0A0E57A,2026-12-25,a5534ceb014fdc4f
-22,,Network Engineering CORE,barclays,"Pune, Gera Commerzone SEZ",ats:Workday,,,,,https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/Network-Engineering-CORE_JR-0000105745,2026-12-25,ca61fba92ca80ca5
-21,,Pega Business Analyst ,icapitalnetwork,IN - Jaipur,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/icapitalnetwork/jobs/8963524002,2026-12-25,98267cdcfdd70cae
-21,,HR Business Partner – India Operations,masco,IN  - Maharashtra - Pune,ats:Workday,,,,,https://masco.wd1.myworkdayjobs.com/masco/job/IN----Maharashtra---Pune/HR-Business-Partner---India-Operations_REQ55122-1,2026-12-25,fb0fa438f81841e8
-21,,Site Reliability Engineer,momentumfinancialservicesgroup,Hyderabad (Remote),ats:Greenhouse,,,,,https://job-boards.greenhouse.io/momentumfinancialservicesgroup/jobs/5519143008,2026-12-25,4fbcd66e7d9ba656
-21,,Investement Associate,Weekday AI,"Mumbai, MH, India",ats:Workable,,,,,https://apply.workable.com/j/127B0BDF6E,2026-12-25,24fc02e0b9c9f33c
-20,,"Infrastructure Security Engineer - Zscaler, WAF & F5",gruve,"Mumbai, Maharashtra, India",ats:Greenhouse,,,,,https://gruve.ai/careers/?gh_jid=5518292008,2026-12-25,fcd8497e2b1b0a9e
-20,,Application Scientist- Liquid Chromatography,newperkinelmer,Mumbai,ats:Workday,,,,,https://newperkinelmer.wd1.myworkdayjobs.com/external/job/Mumbai/Application-Scientist--Liquid-Chromatography_REQ-059075,2026-12-25,32067dcbdfa42e98
-20,,Assistant Professor - Computer Science & Engineering -CSE,The Presidency Group of Institutions,"Bengaluru, India",jobspy:naukri,,2,,,https://www.naukri.com/job-listings-assistant-professor-computer-science-engineering-cse-the-presidency-group-of-institutions-bengaluru-2-to-7-years-261226004335,2026-12-26,47aa231d6c1f7612
-19,,5G NR L2 MAC/Scheduler Engineer,mavenir,"Bangalore, India",ats:Workday,,,,,https://mavenir.wd1.myworkdayjobs.com/mavenir_careers/job/Bangalore-India/XMLNAME-5G-NR-L2-MAC-Scheduler-Engineer_R0016626,2026-12-25,ddea582939483cee
-19,,Network Security Engineer,The Missing Link,"Remote, India",ats:Workable,,,,,https://apply.workable.com/j/6B06521DA3,2026-12-25,f4235aa9fb702d9f
-19,,PCB Design Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/C8C9757E54,2026-12-25,0e8ef268d06fff72
-18,,T1 NOC Analyst,jmawireless,Bengaluru,ats:Lever,,,,,https://jobs.lever.co/jmawireless/91b6ca42-6fdb-4037-b6df-68f0bff1c305,2026-12-25,0b011dffde5b3cd6
-18,,LMS Integration Specialist,JoVE,"Remote, India",ats:Workable,,,,,https://apply.workable.com/j/5EE62B72A4,2026-12-25,23ba89e536f25afe
-18,,System Engineering I,anaplan,Gurugram,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/anaplan/jobs/8918622002,2026-12-25,c5e948bdb269c750
-18,,Finance Controller,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/832F93FFCD,2026-12-25,6948b5f5afd018ad
-18,,Investment Associate,Weekday AI,"Mumbai, MH, India",ats:Workable,,,,,https://apply.workable.com/j/F6850C1B3C,2026-12-25,c9b080d9ee14e9ea
-17,,Business Analyst,Delta Exchange,"Remote, India",ats:Workable,,,,,https://apply.workable.com/j/8ED3475621,2026-12-25,6bebdc9e892593f4
-17,,Site Planning Designer,gehc,"IND31-01-Gurgaon-5A, DLF Cyber City",ats:Workday,,,,,https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/IND31-01-Gurgaon-5A-DLF-Cyber-City/Site-Planning-Designer_R4051629-1,2026-12-25,2a0fc5dba1cba387
-17,,Couchbase DBA,mavenir,"Bangalore, India",ats:Workday,,,,,https://mavenir.wd1.myworkdayjobs.com/mavenir_careers/job/Bangalore-India/Couchbase-DBA_R0016410-1,2026-12-25,e0e09d0dfdef1ff9
-17,,Business Analyst - CVM,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/91DE06312B,2026-12-25,86645a1693480197
-17,,Engineer,Weekday AI,"New Delhi, DL, India",ats:Workable,,,,,https://apply.workable.com/j/75E0C794CA,2026-12-25,85ffb3b51744158d
-17,,Kubernetes Engineer,Weekday AI,"Hyderabad, TS, India (+1 more)",ats:Workable,,,,Kubernetes,https://apply.workable.com/j/CB1FF7A807,2026-12-25,f8112a0b15bb715e
-16,,Planning Analyst - Telephony,lbg,Hyderabad Knowledge Park Tower 2,ats:Workday,,,,,https://lbg.wd3.myworkdayjobs.com/lloyds_technology_centre/job/Hyderabad-Knowledge-Park-Tower-2/Planning-Analyst---Telephony_168209,2026-12-25,6bb962c32f8a26cb
-14,,Apprentice - Talent Acquisition (Night Shift),Innovaccer Analytics,"Noida, UP, India",ats:Workable,,,,,https://apply.workable.com/j/47A86DE96A,2026-12-25,608670d652c99fd8
-14,,IT Systems Administrator,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/dc3a9394-6aba-4043-8f4c-b093fd2d05a6,2026-12-25,06881e9040152adf
-14,,Affiliate Marketing,Weekday AI,"New Delhi, DL, India",ats:Workable,,,,,https://apply.workable.com/j/7D51551E39,2026-12-25,b91426e43d03a1e5
-14,,Property Acquisition,Weekday AI,"Bengaluru, KA, India (+2 more)",ats:Workable,,,,,https://apply.workable.com/j/1B47CB3786,2026-12-25,63c2f8181d973547
-14,,Social media researcher,Weekday AI,"Delhi, DL, India (+2 more)",ats:Workable,,,,,https://apply.workable.com/j/A304BD065A,2026-12-25,4f34b5c94d3e9691
-13,,Regional Coordinator ( EAII Advisors),Evidence Action,"Vijayawada, AP, India",ats:Workable,,,,,https://apply.workable.com/j/E8D9721465,2026-12-25,9ba702ef9f7712f5
-13,,Kids' Product Illustrator,Hadley Designs,"Remote, India (+5 more)",ats:Workable,,,,,https://apply.workable.com/j/93A77A6328,2026-12-25,1354479eaad45713
-13,,Business Process Quality Experienced Professional,hitachi,"Chennai, Tamil Nadu, India",ats:Workday,,,,,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Business-Process-Quality-Experienced-Professional_R0154093,2026-12-25,2cd20bd6263f53cd
-13,,HVDC Electrical Design - MV & LV Power System,hitachi,"Chennai, Tamil Nadu, India",ats:Workday,,,,,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/HVDC-Electrical-Design---MV---LV-Power-System_R0152518-1,2026-12-25,2ad93289135b7009
-13,,Events Coordinator,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/745e95af-98df-4c4f-97f0-cdfe7924200f,2026-12-25,f3249850c3706a88
-13,,SingleView Administrator,jobgether,India,ats:Lever,,,,,https://jobs.lever.co/jobgether/7b353383-1937-4331-a85f-3cf517a13bd9,2026-12-25,a6cdd48063b942ff
-13,,Graphic Designer,kidsu,"Chennai, Tamilnadu",ats:BambooHR,,,,,https://kidsu.bamboohr.com/careers/1605,2026-12-25,c2b8977d85e6f87c
-13,,Admission Counsellor,Apna,"Deoghar, JH, India",ats:Workable,,,,,https://apply.workable.com/j/6626954D09,2026-12-25,62c9339aa42e3939
-13,,SDET,barclays,"Pune, Gera Commerzone SEZ",ats:Workday,,,,,https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/Pune-Gera-Commerzone-SEZ/SDET_JR-0000137793-1,2026-12-25,da3356f43586fd72
-13,,CA- Income Tax and Audit,Weekday AI,"Surat, GJ, India",ats:Workable,,,,,https://apply.workable.com/j/EC8B15C26D,2026-12-25,0a0dd6cac883184f
-13,,Family office - Delhi,Weekday AI,"New Delhi, DL, India",ats:Workable,,,,,https://apply.workable.com/j/AC1DFC1AE7,2026-12-25,5f89514cf6159677
-13,,Marcom,Weekday AI,"New Delhi, DL, India",ats:Workable,,,,,https://apply.workable.com/j/4CDEF89267,2026-12-25,1153cc12f562d03a
-11,,Jira Admin and Tableau Expert,mymoose,India - Pune,ats:Workday,,,,Power BI/Tableau,https://mymoose.wd1.myworkdayjobs.com/careers/job/India---Pune/Program---Product-Ops-Analyst--Data-Analyst-_R12731,2026-12-25,d6c9a7735868ad17
-11,,Firmware Engineer,Weekday AI,"Chennai, TN, India",ats:Workable,,,,Embedded C,https://apply.workable.com/j/7DD1EAF10C,2026-12-25,09d3a6a00c37860e
-10,,Research & Development Engineer - QA,jobgether,India,ats:Lever,,,,Selenium/QA,https://jobs.lever.co/jobgether/dd0b911e-0713-4646-9147-e7980856e7cb,2026-12-25,3c736787aa3dc917
-8,,SAP SF LMS Functional Consultant,jobgether,India,ats:Lever,,,,SAP,https://jobs.lever.co/jobgether/8fc6fc1c-89e3-4d5a-9581-7be0456e985c,2026-12-25,911e145cc18c002d
-6,,SAP SuccessFactors Technical Integration Consultant,jobgether,India,ats:Lever,,,,SAP,https://jobs.lever.co/jobgether/b51060ea-1c30-4ccb-8290-28cabcdc8310,2026-12-25,60cbc0b32d252a3e
+64,Maybe,Software Engineer - Platforms,NEWSOFT CONSULTANTS,"Bengaluru(Mahadevpura), India",jobspy:naukri,,2,Python,,https://www.naukri.com/job-listings-software-engineer-platforms-newsoft-consultants-bengaluru-2-to-5-years-261226005044,2026-12-26,054530c26bb9547d
+64,Maybe,AL/ML Engineer,algoleap,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Machine learning,,https://www.linkedin.com/jobs/view/4504288513,2026-12-26,89e021c17008f19d
+63,Maybe,Python Agentic AI Developer,Arohana Tech Solutions Private Limited,"Bengaluru, Karnataka, India",jobspy:linkedin,,,"Agents, Python",,https://www.linkedin.com/jobs/view/4505286505,2026-12-26,7c3a62272c05b468
+52,Maybe,AI Engineer TSG,Burns & McDonnell India,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4417879431,2026-12-26,e07e49ae44caaf14
+44,,Prompt Engineer,BRILLIKO INSTITUTE,"KA, India",jobspy:indeed,,,"Machine learning, Python","GenAI, Prompt engineering",https://in.indeed.com/viewjob?jk=a71df553a1588b36,2026-12-26,9ac92437b44cca33
+44,,Data Scientist,Merck Life Science,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4498803515,2026-12-26,b009791839718264
+41,,AADC-Industry & Function-AI & Data-CDI-Analyst,Accenture in India,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4498823432,2026-12-26,0f01486258d0a063
+36,,Junior Software Test Engineer – Manual Testing,Idyaite Technology Solutions Private Limited,"KA, India",jobspy:indeed,,1,"AWS, CI/CD","Azure, Selenium/QA",https://in.indeed.com/viewjob?jk=37215b806e113356,2026-12-26,f08a508fc926c953
+36,,Engineer Gen AI,Magna International,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,GenAI,https://www.linkedin.com/jobs/view/4490701983,2026-12-26,c1eeb9803f649799
+34,,Applications Development Engineer,Applied Materials,"KA, India",jobspy:indeed,,,,,https://in.indeed.com/viewjob?jk=b2eac34e1798bf9f,2026-12-26,2e319cbb8eaea4a2
