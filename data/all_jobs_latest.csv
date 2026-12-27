@@ -1,25 +1,6 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-64,Maybe,"Data Engineer (Python, 2-4 yrs)",Archer,"Bengaluru, Karnataka, India",jobspy:linkedin,,2,Python,,https://www.linkedin.com/jobs/view/4505519167,2026-12-27,a4b0c5dcd43c767a
-47,Maybe,Data Engineer - Oficer,State Street,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4506168409,2026-12-27,077f29315d4e0a5d
-46,Maybe,Software Engineer,jda,Hyderabad,ats:Workday,,,,,https://jda.wd5.myworkdayjobs.com/jda_careers/job/Hyderabad/Software-Engineer_263944,2026-12-26,def8da5785eda889
-45,,AI Benchmarking Spec. -Spanish,Amazon,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4506618398,2026-12-26,d2ca034ad4212536
-42,,AADC-Industry & Function-AI & Data-AI Labs- Consultant,Foundrings LLP,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4506613622,2026-12-26,c6a71ab9d7c53b32
-40,,DEVELOPER L4,Wipro,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4506631031,2026-12-27,625d4d3391fbe543
-25,,Post Doctoral Fellows – Artificial Intelligence and Internet of things @ Bengaluru,Amrita Vishwa Vidyapeetham,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4504734219,2026-12-27,9c3b106177ec6529
-23,,SDLC Engineer,point72,India,ats:Greenhouse,,,,,https://boards.greenhouse.io/point72/jobs/8555513002?gh_jid=8555513002,2026-12-26,6a2f03d431eb95d7
-23,,Forward Deployed Engineer,turing,"Gurugram, Haryana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/turing/jobs/6301629004,2026-12-26,2919442afbfbe619
-23,,Forward Deployed Engineer (24 LPA),Jumbo Consulting,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4505296983,2026-12-27,fbf04ca2cfb5b363
-22,,Payroll Integrations Specialist,globalli,"India, Philippines",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalli/jobs/5334594007,2026-12-26,b056e980bb058c20
-22,,Post Doctoral Fellows – Green Computing @ Bengaluru,Amrita Vishwa Vidyapeetham,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4504725561,2026-12-27,8869d67581d38b7c
-19,,2153469-Test Engineer,endpointclinical,"Hyderabad, India",ats:Lever,,,,,https://jobs.lever.co/endpointclinical/a545f716-7ab1-458b-a26b-8cd05ec06ade,2026-12-26,1836d7e5a8cc4fa9
-19,,Payroll Compliance & Tax Analyst,globalli,"India, Philippines",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalli/jobs/5335945007,2026-12-26,a782d35e5537bc57
-18,,Payroll Specialist,globalli,"India, Philippines",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalli/jobs/5334548007,2026-12-26,a5ea253f86f9cd58
-18,,Security Engineer,skildai-careers,"Bengaluru, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/skildai-careers/jobs/5512245008,2026-12-26,92a9c5a2e654e484
-18,, Credit Specialist,xometry,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/xometry/jobs/5334434007,2026-12-26,c18d807cc08704ca
-17,,IN-Associate Executive Facilities - BYDS,jda,Pune - BYDS,ats:Workday,,,,,https://jda.wd5.myworkdayjobs.com/jda_careers/job/Pune---BYDS/IN-Associate-Executive-Facilities---BYDS_264115,2026-12-26,d43833d92207dc3f
-16,,Integrations Specialist,globalli,"India, Philippines",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalli/jobs/5335953007,2026-12-26,392d6bf995456cc3
-15,,Business Analyst-STP,capco,India - Bengaluru; India - Chennai ; India - Gurugram; India - Hyderabad; India - Mumbai; India - Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/capco/jobs/8497530,2026-12-26,5788ce7a1d2ad4a1
-14,,Customer Success Specialist  II,rubrik,"Bangalore, India",ats:Greenhouse,,,,,https://www.rubrik.com/company/careers/departments/job.8500149?gh_jid=8500149,2026-12-26,2ca2b893a54f3c91
-13,,Benefits Coordinator,globalli,"India, Philippines",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalli/jobs/5335967007,2026-12-26,a4d9cde624b5c875
-13,,Events Coordinator,instead,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/instead/jobs/8242296003,2026-12-26,14b7626306f8d2fe
-13,,Marketing Operations Specialist ,xometry,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/xometry/jobs/5318420007,2026-12-26,b9e1b8c2d676e73a
+64,Maybe,Data Scientist,Individual Recruiter,"KA, India",jobspy:indeed,₹6.2–20.2 LPA,,"Machine learning, Time series",,https://in.indeed.com/viewjob?jk=89794b70d3b31582,2026-12-27,5611bd32d461f744
+56,Maybe,Spring Boot Technical Specialist - Hibernate,HCLTech,"KA, India",jobspy:indeed,,,"AWS, Java, Microservices, REST, Spring Boot",Azure,https://in.indeed.com/viewjob?jk=6b42511b7beb815f,2026-12-27,596ff975140a07e5
+50,Maybe,"AI Developer, Digital Enterprise",Magna International,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4457080373,2026-12-27,eee20dc1dc40ed0d
+48,Maybe,Engineer - AI Orchestration (Windows),Qualcomm,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4379405201,2026-12-27,04a2e9f992ea775c
+35,,"Forward Deployed Engineer, GenAI, YouTube",Google,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,GenAI,https://www.linkedin.com/jobs/view/4489588469,2026-12-27,e9ea13286d23f627
