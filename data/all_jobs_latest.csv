@@ -1,6 +1,19 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-64,Maybe,Data Scientist,Individual Recruiter,"KA, India",jobspy:indeed,₹6.2–20.2 LPA,,"Machine learning, Time series",,https://in.indeed.com/viewjob?jk=89794b70d3b31582,2026-12-27,5611bd32d461f744
-56,Maybe,Spring Boot Technical Specialist - Hibernate,HCLTech,"KA, India",jobspy:indeed,,,"AWS, Java, Microservices, REST, Spring Boot",Azure,https://in.indeed.com/viewjob?jk=6b42511b7beb815f,2026-12-27,596ff975140a07e5
-50,Maybe,"AI Developer, Digital Enterprise",Magna International,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4457080373,2026-12-27,eee20dc1dc40ed0d
-48,Maybe,Engineer - AI Orchestration (Windows),Qualcomm,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4379405201,2026-12-27,04a2e9f992ea775c
-35,,"Forward Deployed Engineer, GenAI, YouTube",Google,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,GenAI,https://www.linkedin.com/jobs/view/4489588469,2026-12-27,e9ea13286d23f627
+71,Strong,Data Engineer,equifax,IND-Pune-Equifax Analytics-PEC,ats:Workday,,2,"Agents, CI/CD, Git, LangChain, Python, SQL","GCP, Prompt engineering, Terraform",https://equifax.wd5.myworkdayjobs.com/external/job/IND-Pune-Equifax-Analytics-PEC/Data-Engineer_J00180141,2026-12-27,ab152a96b467d018
+64,Maybe,Software Engineer (Java/Go),JFrog,"KA, India",jobspy:indeed,,,"Agents, CI/CD, Docker, Java, Linux","Go, Kubernetes, Terraform",https://in.indeed.com/viewjob?jk=6079e1099d328a7d,2026-12-28,202034f687c3b259
+62,Maybe,Procurement COE- Data Analyst,GE Vernova,"KA, India",jobspy:indeed,,,"AWS, C++, Deep learning, FAISS, LLM, Machine learning, Python, RAG, SQL, TensorFlow, Time series, scikit-learn","Azure, GenAI, MLOps, PyTorch",https://in.indeed.com/viewjob?jk=4872dd9255767972,2026-12-28,ce2df63f68ca775c
+59,Maybe,Developer II - DevOps Engineering,UST,"KA, India",jobspy:indeed,,,"AWS, CI/CD, Docker, Git, Linux, Python","Azure, Kubernetes, Terraform",https://in.indeed.com/viewjob?jk=cb275d8f36c6c950,2026-12-28,6fc74bacec2c395a
+56,Maybe,Analytic Scientist (Python/ Spark/ AWS),FICO,"Bengaluru, Karnataka, India",jobspy:linkedin,,,"AWS, Python",Spark,https://www.linkedin.com/jobs/view/4505540857,2026-12-28,658d33a8acebcbcd
+51,Maybe,AI Fullstack Engineer,CirrusLabs,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4504774178,2026-12-28,3a17dd186c87fb30
+45,,Data Scientist-3,Cashfree,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4505574053,2026-12-28,7db8a7d2008d420f
+44,,Data Scientist,Recro,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4505554558,2026-12-28,0cb5ba9e9ecdf709
+43,,"Founder's Office, AI Data Ops",Origin,"Bengaluru, Karnataka, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4506680741,2026-12-28,424793894c71f4f8
+38,,Fullstack Developer,HOUSE OF VALERION ,"Bengaluru(Whitefield), India",jobspy:naukri,,2,,JavaScript,https://www.naukri.com/job-listings-fullstack-developer-house-of-valerion-bengaluru-2-to-2-years-281226011278,2026-12-28,a3eefa57c9018fd8
+23,,Associate Product Engineer,bakertilly,IND KA Bangalore - Cherry Hills,ats:Workday,,,,,https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/IND-KA-Bangalore---Cherry-Hills/Associate-Product-Engineer_JR109282,2026-12-27,93391867e3ed5bf2
+23,,Forward Deployed Engineer,turing,"Mumbai, Maharashtra, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/turing/jobs/6301666004,2026-12-26,642828d808b622b5
+22,,Client Solutions Engineer - Networks ,picoquantitativetrading,Hyderabad; Mumbai; Pune,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4737761006,2026-12-27,c0b233c6de9a8a91
+22,,Frontend Engineer,gusri solutions,"KA, India",jobspy:indeed,₹20.0 LPA,,"Git, REST","JavaScript, React, Selenium/QA, TypeScript",https://in.indeed.com/viewjob?jk=60f17cda98ec25ce,2026-12-28,99408cea566f4555
+20,,Payroll Associate,bakertilly,IND KA Bangalore - Cherry Hills,ats:Workday,,,,,https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/IND-KA-Bangalore---Cherry-Hills/Payroll-Associate_JR107605,2026-12-27,75f590d034b3402a
+18,,AFS RE Associate,bakertilly,IND KA Bangalore - Cherry Hills,ats:Workday,,,,,https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/IND-KA-Bangalore---Cherry-Hills/AFS-RE-Associate_JR109479,2026-12-27,c43fbe49b54128b9
+17,,O&G Associate - Managed Services - Accounting and Finance,bakertilly,IND KA Bangalore - Cherry Hills,ats:Workday,,,,,https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/IND-KA-Bangalore---Cherry-Hills/O-G-Associate---Managed-Services---Accounting-and-Finance_JR109508,2026-12-27,105d3c495719b6f4
+16,,Technical Consultant,contentbloom,"Noida, Uttar Pradesh",ats:BambooHR,,,,,https://contentbloom.bamboohr.com/careers/59,2026-12-27,fbcc32098021125c
