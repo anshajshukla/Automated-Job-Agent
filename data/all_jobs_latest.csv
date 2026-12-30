@@ -1,25 +1,149 @@
 match,tier,title,company,location,source,salary,min_exp,matched,missing,url,posted,key
-96,Strong,AI Engineer / AI Developer,Northridge Partners,"KA, India",jobspy:indeed,,,"Agents, CI/CD, Embeddings, FAISS, Git, LLM, LLM evaluation, Microservices, NLP, Python, RAG, REST","Azure, GenAI, Prompt engineering",https://in.indeed.com/viewjob?jk=ddb01d090266d5c5,2026-12-29,45506fd6fffde4e0
-92,Strong,"Data Engineer I, Data Engineer RBS",Amazon.com,"KA, India",jobspy:indeed,,2,"AWS, Deep learning, LLM, Machine learning, NLP, Python, RAG, SQL","GenAI, Scala, Spark",https://in.indeed.com/viewjob?jk=3d06365b2a1415d5,2026-12-29,355f591da6609aad
-91,Strong,AI Engineer,BT Group,"KA, India",jobspy:indeed,,,"Agents, Deep learning, Docker, Embeddings, FAISS, FastAPI, Hugging Face, Kafka, LLM, LangChain, LangGraph, Machine learning, Microservices, NLP, PostgreSQL, Python, RAG, REST, Redis","Distributed systems, Elasticsearch, Kubernetes, MLOps, Prompt engineering, PyTorch, React, Ruby",https://in.indeed.com/viewjob?jk=7686d27da73a6c90,2026-12-29,c678cdcca94ec3fe
-88,Strong,"Data Scientist, International Seller Services",Amazon.com,"KA, India",jobspy:indeed,,2,"Agents, Deep learning, LangChain, Machine learning, Python, SQL, TensorFlow, Time series","GenAI, PyTorch, Spark",https://in.indeed.com/viewjob?jk=f481e84b6763856d,2026-12-29,a4caecb0154b0072
-87,Strong,"Software Developer, AI","Endpoint Clinical, Inc","KA, India",jobspy:indeed,,2,"Deep learning, Hugging Face, Java, NLP, Python","C#/.NET, JavaScript, Prompt engineering",https://in.indeed.com/viewjob?jk=821ced37453609ce,2026-12-29,3785d7780991069c
-82,Strong,Apprentice - AI-Enabled Software Quality & Delivery Engineering,Fox Corporation,"KA, India",jobspy:indeed,,,"Agents, CI/CD, LLM, NLP, Python","JavaScript, Selenium/QA",https://in.indeed.com/viewjob?jk=f771d413a969b49e,2026-12-29,c7b91a5ae3556fbb
-82,Strong,Data Engineer,Loyalytics Consulting,"KA, India",jobspy:indeed,,1,"Kafka, Machine learning, PostgreSQL, Python, SQL","Airflow, Azure, Power BI/Tableau, Spark",https://in.indeed.com/viewjob?jk=d87e7b7c0875a4d1,2026-12-29,01f9ee10a1278955
-77,Strong,Java Full Stack Developer- PAN INDIA (0-2 Years Exp),Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,0,"Java, Spring Boot",Angular,https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023578,2026-12-29,6dcca35b6dcda490
-75,Strong,Java Full Stack Developer(1-2 Years)-Pan India,Infosys,"Bengaluru, Hyderabad, Pune, India",jobspy:naukri,,1,"Java, Spring Boot",Angular,https://www.naukri.com/job-listings-java-full-stack-developer-1-2-years-pan-india-infosys-hyderabad-pune-bengaluru-1-to-2-years-291226025216,2026-12-29,6f9a6ace65b93fa5
-75,Strong,Fullstack Developer,Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,0,"Java, Python",C#/.NET,https://www.naukri.com/job-listings-fullstack-developer-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023202,2026-12-29,d678a386145fca21
-72,Strong,Fullstack Software Developer,Infosys,"Bengaluru, Pune, Chennai, India",jobspy:naukri,,1,"Java, Python",C#/.NET,https://www.naukri.com/job-listings-fullstack-software-developer-infosys-pune-chennai-bengaluru-1-to-2-years-291226023118,2026-12-29,d4bf88827a8b09f3
-70,Strong,Java Full Stack Developer(1-2 yrs)-Pan India,Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,1,"Java, Spring Boot","Angular, React",https://www.naukri.com/job-listings-java-full-stack-developer-1-2-yrs-pan-india-infosys-hyderabad-chennai-bengaluru-1-to-2-years-291226025406,2026-12-29,0f1975013e766ead
-64,Maybe,Associate Security Platform Engineer,NTT DATA,"KA, India",jobspy:indeed,,,"Linux, Payments",,https://in.indeed.com/viewjob?jk=a929f4f7d81c83f5,2026-12-29,8d10ffd8bce642aa
-64,Maybe,AI Engineer (Python) - Remote Work,BairesDev,"Bengaluru, Karnataka, India",jobspy:linkedin,,,Python,,https://www.linkedin.com/jobs/view/4506216625,2026-12-29,3e05df2cf22a89f0
-61,Maybe,Python Fullstack Developer (1-2 yrs)-Pan India,Infosys,"Bengaluru, Hyderabad, Pune, India",jobspy:naukri,,1,Python,Angular,https://www.naukri.com/job-listings-python-fullstack-developer-1-2-yrs-pan-india-infosys-hyderabad-pune-bengaluru-1-to-2-years-291226025151,2026-12-29,cca6ce1db6b84fb7
-61,Maybe,Python Fullstack Developer- PAN INDIA (0-2 Years),Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,0,Python,Angular,https://www.naukri.com/job-listings-python-fullstack-developer-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023900,2026-12-29,588b4dc3ca039538
-56,Maybe,AI-Native Full Stack Developer,Cresc Datasoft,"Bengaluru, Coimbatore, India",jobspy:naukri,,1,SQL,"JavaScript, React",https://www.naukri.com/job-listings-ai-native-full-stack-developer-cresc-datasoft-coimbatore-bengaluru-1-to-3-years-291226024933,2026-12-29,d53f15e47b773a08
-55,Maybe,Python Full Stack Developer(1-2 yrs)-Pan India,Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,1,Python,"Angular, React",https://www.naukri.com/job-listings-python-full-stack-developer-1-2-yrs-pan-india-infosys-hyderabad-chennai-bengaluru-1-to-2-years-291226025428,2026-12-29,ecd34f9155579e69
-51,Maybe,AI Engineer,Plex,"Bangalore Urban district, India",jobspy:linkedin,,,,,https://www.linkedin.com/jobs/view/4505324069,2026-12-29,3af319176a49a701
-51,Maybe,Junior AI Video Editor,Dentsu,"KA, India",jobspy:indeed,,1,,Computer vision,https://in.indeed.com/viewjob?jk=5b002c06c3099975,2026-12-29,93a68d26683f45be
-45,,Founder's Office,Bolna AI,"KA, India",jobspy:indeed,,,LLM evaluation,Ruby,https://in.indeed.com/viewjob?jk=3fc000f5da073eb9,2026-12-29,15d9c5aded435ee7
-39,,.Net Full Stack Developer(PAN INDIA),Infosys,"Bengaluru, Pune, Chennai, India",jobspy:naukri,,1,,"Angular, C#/.NET",https://www.naukri.com/job-listings-net-full-stack-developer-pan-india-infosys-pune-chennai-bengaluru-1-to-2-years-291226025504,2026-12-29,85ccfb68cd40bc2f
-36,,.Net Full Stack Developer(1-2 yrs)-Pan India,Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,1,,"Angular, C#/.NET, React",https://www.naukri.com/job-listings-net-full-stack-developer-1-2-yrs-pan-india-infosys-hyderabad-chennai-bengaluru-1-to-2-years-291226025421,2026-12-29,d6561b0134684a7f
-36,,.Net Fullstack Developer (1-2 Years)-Pan India,Infosys,"Bengaluru, Hyderabad, Pune, India",jobspy:naukri,,1,,"Angular, C#/.NET, React",https://www.naukri.com/job-listings-net-fullstack-developer-1-2-years-pan-india-infosys-hyderabad-pune-bengaluru-1-to-2-years-291226025290,2026-12-29,9810cca768658058
+88,Strong,Design Engineer – AI-Driven CAD Automation,Quest Global,"KA, India",jobspy:indeed,,,"Agents, Machine learning, Python",,https://in.indeed.com/viewjob?jk=181d860ae9a3a7b4,2026-12-30,a5c738d02da5d415
+85,Strong,Backend - Java Developer,Recruise India Consulting,"Bengaluru, India",jobspy:naukri,₹5.0–15.0 LPA,2,"Java, Microservices, Spring Boot",,https://www.naukri.com/job-listings-backend-java-developer-recruise-india-consulting-bengaluru-2-to-5-years-301226014018,2026-12-30,36fb93cd6e13dcb6
+72,Strong,"Java, Python. .NET (Fresher)",Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,0,"Java, Python",C#/.NET,https://www.naukri.com/job-listings-java-python-net-fresher-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226012663,2026-12-30,1b8348648f4158c6
+64,Maybe,DevOps Engineer – AI & Cybersecurity,Design Tokri,"KA, India",jobspy:indeed,₹10.0–15.0 LPA,,"AWS, CI/CD, LLM, NLP","Azure, GCP, Kubernetes, Terraform",https://in.indeed.com/viewjob?jk=9c5d14cb8f22a6fb,2026-12-30,ab167818f0e7f6d9
+55,Maybe,C++ Software Developer,Weekday AI,"Hyderabad, TS, India",ats:Workable,,,C++,,https://apply.workable.com/j/99316C4340,2026-12-29,7ee1df6704df43f7
+54,Maybe,AI SDK Engineer,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/559813DAD5,2026-12-29,7dea1d492cf52839
+51,Maybe,"Software Developer, AI",endpointclinical,"Bengaluru, India",ats:Lever,,,,,https://jobs.lever.co/endpointclinical/13888fc2-f5b7-439e-9f75-e9eff765acb1,2026-12-29,0d774baa8d82a750
+51,Maybe,"Software Engineering, MTS (Backend)",salesforce,India - Hyderabad,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272,2026-12-29,9207e92af871e040
+51,Maybe,C++ Audio and Video Software Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,C++,,https://apply.workable.com/j/757D6A49BD,2026-12-29,4ff66ae1cd9be6d4
+50,Maybe,Software Engineer I,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/110291CA36,2026-12-29,7800ecce7d7d5f79
+48,Maybe,Advance Software Engineer,aptiv,"Bangalore, India",ats:Workday,,,,,https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/Bangalore-India/Advance-Software-Engineer_J000705058,2026-12-29,c41ab6f80739b340
+48,Maybe,DSP Software Engineer,aptiv,"Bangalore, India",ats:Workday,,,,,https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/Bangalore-India/DSP-Software-Engineer_J000703974,2026-12-29,3a3bd206658ebcd9
+47,Maybe,CPU Performance Software Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/21AB3CF747,2026-12-29,d9c3760d5bf18230
+46,Maybe,Cloud Infrastructure / Platform Engineer - FinOps,ffive,Hyderabad (SEZ),ats:Workday,,,,,https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Cloud-Infrastructure---Platform-Engineer---FinOps_RP1039790,2026-12-29,d72b911688ef73aa
+46,Maybe,Semiconductor ATE Test Program Developer,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/5AA4B89CC7,2026-12-29,481016f351026c9c
+44,,Fullstack Developer,Aura Technologies,"Chennai, TN, India",ats:Workable,,,,,https://apply.workable.com/j/A3B28A93C5,2026-12-29,bf551523008a9eff
+42,,Linux Software Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,Linux,,https://apply.workable.com/j/F4C2D885CA,2026-12-29,3e93848968ebc664
+40,,Business Coordinator / MIS Developer,Weekday AI,"Hyderabad, TS, India",ats:Workable,,,,,https://apply.workable.com/j/3182D98035,2026-12-29,3086a81bec745133
+34,,Data Engineering SMTS,Salesforce,"KA, India",jobspy:indeed,,,"Agents, LLM evaluation, MCP","Airflow, Prompt engineering, Salesforce, Spark",https://in.indeed.com/viewjob?jk=11c5c1a8e7b84661,2026-12-30,cd7b68b179edb265
+32,,Salesforce Developer,jadeglobal,"Bengaluru, Karnataka",ats:Workday,,,,Salesforce,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/Salesforce-Developer_R-106879,2026-12-29,4161ad6466b76a24
+32,,System Engineers,Yokogawa,"KA, India",jobspy:indeed,,,,,https://in.indeed.com/viewjob?jk=ec9cae3d36c9af78,2026-12-30,81e977d896eb07df
+32,,.NET Fullstack,Infosys,"Bengaluru, Hyderabad, Chennai, India",jobspy:naukri,,0,,"Angular, C#/.NET",https://www.naukri.com/job-listings-net-fullstack-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226012365,2026-12-30,b60ca0495862cdd2
+32,,Virtualization Infrastructure Specialist,Kyndryl,"KA, India",jobspy:indeed,,,"AWS, Linux",,https://in.indeed.com/viewjob?jk=fba9b8bee4534169,2026-12-30,6385a8cd874cdff5
+30,,Customer Application Engineer I,ivalua,"Pune, Maharashtra, India",ats:Greenhouse,,,,,https://boards.greenhouse.io/ivalua/jobs/8484230?gh_jid=8484230,2026-12-29,c7bc80ce47a0b244
+28,,Devops Engineer,purestorage,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/purestorage/jobs/8476128,2026-12-29,0fb23c2d6523c5b6
+27,,PCMM Engineer,Unique Measurement Service,"Bengaluru, Hosur, Coimbatore, India",jobspy:naukri,,0,,,https://www.naukri.com/job-listings-pcmm-engineer-unique-measurement-service-hosur-coimbatore-bengaluru-0-to-1-years-301226014568,2026-12-30,61d3cee1adf2bd2a
+25,,Post-Silicon Validation Applications Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/BAE98822D4,2026-12-29,9a9beac4093d456b
+25,,Smart Card OS Verification Engineer,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/D9F342E9F1,2026-12-29,f32094804870127c
+24,,Cloud Operations Engineer,energyexemplarllc,"Pune, Maharashtra, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/energyexemplarllc/jobs/5520003008,2026-12-29,9cb08fe7b8a89256
+24,,Analystics Engineer,Mellow Sleep,"Remote, India",ats:Workable,,,,,https://apply.workable.com/j/0A60EAD269,2026-12-29,cee9521b5224c97d
+24,,Cloud Operations Engineer,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/DAFBD3C375,2026-12-29,b164d223b2b5769c
+23,,Data Migration Analyst,globalli,"India, Philippines",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalli/jobs/5339699007,2026-12-29,4793ea1956c9ca63
+23,,IAM Security Engineer,The Missing Link,"Remote, India",ats:Workable,,,,,https://apply.workable.com/j/1D79F2F4E0,2026-12-29,d280b7b3d9b52ab2
+23,,Networking Systems Applications Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/FDC368BFE3,2026-12-29,782151869821ed23
+22,,Proposals Engineer - Gas Treating,jord,"Hyderabad, Telangana",ats:BambooHR,,,,,https://jord.bamboohr.com/careers/453,2026-12-28,9431f644f51d3b4d
+22,,Contract - Procurement,piramalpharma,Mumbai,ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Mumbai/Contract---Procurement_10058,2026-12-29,22185b6facd904eb
+22,,Accounts Payable Coordinator I (T&E),syneoshealth,IND-Gurugram,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Gurugram/Accounts-Payable-Coordinator-I--T-E-_25101293-1,2026-12-29,8ca2f04e7b19cb82
+22,,PCIe Verification and Validation Engineer,Weekday AI,"Hyderabad, TS, India",ats:Workable,,,,,https://apply.workable.com/j/3421159490,2026-12-29,3babea20aec5b8de
+22,,Analyst - RTR (HK),wpp,"Mumbai, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/wpp/jobs/8844362002,2026-12-29,3b97dd9a646ff7b1
+22,,Designer / Junior Designer (Autodesk Advance Steel & AutoCAD 2D/3D),zeeco,"Mumbai, Maharashtra",ats:Lever,,,,,https://jobs.lever.co/zeeco/081a30b7-dc68-4b16-bf3c-6135f45869e3,2026-12-29,c2a83ff83c7d52bd
+22,,Analyst,Ehrs Hercolleagues,"Bengaluru, India",jobspy:naukri,,2,,,https://www.naukri.com/job-listings-analyst-ehrs-hercolleagues-bengaluru-2-to-4-years-301226016306,2026-12-30,a4ac1fe76a7e6334
+21,,Analyst Business Systems,empower,KA Bangalore,ats:Workday,,,,,https://empower.wd12.myworkdayjobs.com/empower/job/KA-Bangalore/Analyst-Business-Systems_R0054820,2026-12-29,e612b73cfd314ff4
+21,,Trade Operations Associate,openfx,"India, Bengaluru",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/openfx/jobs/5521039008,2026-12-29,7a96eae4dcdd9c2d
+21,,Member Care Specialist- Hindi (f/m/x),Progyny Global,Remote (India),ats:Join,,,,,https://join.com/companies/apryl/17080316,2026-12-29,bd90de21c59c5e95
+21,,Software Quality Engineer - USB and Ethernet,Weekday AI,"Hyderabad, TS, India",ats:Workable,,,,,https://apply.workable.com/j/0ACB617316,2026-12-29,0b86536551f1cac0
+20,,Oracle BA,jadeglobal,"Pune, Maharashtra",ats:Workday,,,,,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Oracle-BA_R-106756,2026-12-29,137668013b5e2295
+20,,IT Operations Engineer,perforce,"Pune, Maharashtra",ats:Lever,,,,,https://jobs.lever.co/perforce/854a231b-bf62-49c8-ba5d-b32f2bd3f9d8,2026-12-29,cb632d3cd96953c3
+20,,"Practice Test Content Editor, Math (Contract)",studycontractors,Remote India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/studycontractors/jobs/5520226008,2026-12-29,2855c20562d0ccc2
+20,,Stat Programmer II ClinPharm,syneoshealth,IND-Hyderabad-Hybrid,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad-Hybrid/Stat-Programmer-II-ClinPharm_25114303,2026-12-29,c6f4d69b7bd50471
+20,,Linux Power Drivers Development Engineer,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,Linux,,https://apply.workable.com/j/0A4C1774B8,2026-12-29,7a5e0e8529dce778
+20,,Analyst - Indirect Tax (Temp),wpp,Mumbai,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/wpp/jobs/8990176002,2026-12-29,2253d4c8a6148173
+20,,Corporate Engineer,copart,IN Hyderabad,ats:Workday,,,,,https://copart.wd12.myworkdayjobs.com/copart/job/IN-Hyderabad/Corporate-Engineer_JR110980,2026-12-29,d4c600682bb24b00
+19,,Data Analyst,FE fundinfo,"Chennai, TN, India",ats:Workable,,,,,https://apply.workable.com/j/AA96706524,2026-12-29,1e22dab4113dd24d
+19,,Monitoring and Reliability engineer (Windows and Linux),orioninnovation,"Chennai, Tamil Nadu; Hyderabad, Telangana, India; Pune, Maharashtra, India",ats:Greenhouse,,,Linux,,https://www.orioninc.com/careers/job/?gh_jid=4738006006,2026-12-29,7802f3a347ce0a7b
+19,,Electrical Design Engineer,Petrotec Group,"Chennai, TN, India",ats:Workable,,,,,https://apply.workable.com/j/CE1FC02794,2026-12-29,fa9bbe5d9225cb5b
+19,,FTC – Supply Chain,piramalpharma,Mumbai,ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Mumbai/FTC---Supply-Chain_8558,2026-12-29,af313c16c26c5b25
+19,,Desk Side Services Engineer,astreya,"Remote, India",ats:Workday,,,,,https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Remote-India/Desk-Side-Services-Engineer_R0019117,2026-12-29,8e11e28d0edd4380
+19,,"Cloud Account Executive - Marketing cloud, BFSI",salesforce,India - Mumbai,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Mumbai/Cloud-Account-Executive---Marketing-cloud--BFSI_JR369762,2026-12-29,4f0abd22352f29aa
+19,,Financial Analyst,syneoshealth,IND-Gurugram,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Gurugram/Financial-Analyst_25110977,2026-12-29,c3b784150fec7aac
+19,,Safety & PV Specialist I (Russian Fluent) - India,syneoshealth,IND-Gurugram-Hybrid,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Gurugram-Hybrid/Safety---PV-Specialist-I--Russian-Fluent----India_25111286,2026-12-29,d51a70a82fcb3f0b
+19,,Device Driver IP Validation Engineer,Weekday AI,"Bengaluru, KA, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/422811B87B,2026-12-29,085e82ca535c27ff
+19,,Commissions Analyst,cordance,"Pune, Maharashtra, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/cordance/jobs/5521084008,2026-12-29,7baa24a51bf0800b
+18,,Field Operations Executive - Arctic Engine,Apna,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/0A3ABF215C,2026-12-29,4ae8e454b72ab4a6
+18,,Security Engineer,appviewx,Bengaluru / Coimbatore,ats:Greenhouse,,,,,https://www.appviewx.com/current-openings/?gh_jid=6286613004,2026-12-29,171e077fe5dd4a1a
+18,,Enterprise Account Executive,qualtrics,India (Remote),ats:Greenhouse,,,,,https://www.qualtrics.com/careers/us/en/job/8510521?gh_jid=8510521,2026-12-29,12beb844a88b302d
+18,,NOC Cloud Supervisor,availity,India,ats:Workday,,,,,https://availity.wd1.myworkdayjobs.com/availity_careers_india/job/India/NOC-Cloud-Supervisor_R0008675,2026-12-29,1ebac0904cb0e0d8
+18,,Customer Success Advisor,siteminder,Pune,ats:Ashby,,,,,https://jobs.ashbyhq.com/siteminder/4e5f3e1c-45d1-4877-8616-2f0b80e06ad6,2026-12-29,c2c97fb77cc79793
+18,,"Practice Test Content Editor, Earth Science (Contract)",studycontractors,Remote India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/studycontractors/jobs/4949506008,2026-12-29,5757c8fe27afa765
+18,,IT Data Analyst,syneoshealth,IND-Hyderabad-Hybrid,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad-Hybrid/IT-Data-Analyst_25107704,2026-12-29,ec28fba2ae03dd1a
+18,,Business Travel Consultant II (Mumbai - Remote),tripactions,"Mumbai, IN",ats:Greenhouse,,,,,https://navan.com/careers/openings?gh_jid=8170874,2026-12-29,211ec71b028f1926
+18,,Fraud Decision Scientist,tripactions,"Bengaluru, IN",ats:Greenhouse,,,,,https://navan.com/careers/openings?gh_jid=8489856,2026-12-29,49d8fe29df763099
+18,,Control Systems Engineer/Scientist: POD Dynamics & Control (Research Track),Weekday AI,"Pune, MH, India",ats:Workable,,,,,https://apply.workable.com/j/3FF289CA97,2026-12-29,85a8665c6738edab
+18,,Systems PnP Engineer - Graphics Validation,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/43F0CD7FF3,2026-12-29,5c3eaf1fcdd7134b
+17,,Business Analyst,episodesix,"Chennai, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/episodesix/jobs/6135623004,2026-12-29,698e144f0e45797a
+17,,Business Analyst,episodesixlinkedin,"Chennai, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/episodesixlinkedin/jobs/6135624004,2026-12-29,b97ca9fb0ee6b84b
+17,,Quality Assurance Associate,ethoslife,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/ethoslife/jobs/8990190002,2026-12-29,b4e10268b5f959ef
+17,,Recruiter (6 months Contract),fictiv,"Bengaluru, India Office",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/fictiv/jobs/8988041002,2026-12-29,c45eacdf5e01305e
+17,,CA Industrial Trainee,gleanwork,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/gleanwork/jobs/4766971005,2026-12-29,a62783ae7ffe8dba
+17,,MEL Specialist,nature,"New Delhi, India",ats:Workday,,,,,https://nature.wd108.myworkdayjobs.com/externalcareers/job/New-Delhi-India/MEL-Specialist_JR104387,2026-12-29,c9915993b9baf63d
+17,,"Associate, Performance Marketing",razorpaysoftwareprivatelimited,Bengaluru,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005,2026-12-29,3c775adc2408ccf2
+17,,NOC Contact Centre Engineer,availity,India,ats:Workday,,,,,https://availity.wd1.myworkdayjobs.com/availity_careers_india/job/India/NOC-Contact-Centre-Engineer_R0008710,2026-12-29,bc8bf61d7d226ea0
+17,,Salesforce Engineer (Hybrid ) ,smartsheet,"Bangalore, INDIA",ats:Greenhouse,,,,Salesforce,https://job-boards.greenhouse.io/smartsheet/jobs/8518388,2026-12-29,80259c31f453039e
+17,,Financial Controller - Operating Company Finance - Associate,stage,Gurugram,ats:Greenhouse,,,,,https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304110004,2026-12-29,08da3f4ba72bf28c
+17,,"Practice Test Content Editor, Health (Contract)",studycontractors,Remote India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/studycontractors/jobs/4949521008,2026-12-29,855bd449f2e3788f
+17,,Pre-Award Services Associate,syneoshealth,IND-Hyderabad-Hybrid,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad-Hybrid/Pre-Award-Services-Associate_25114433,2026-12-29,4c01360c076dadc7
+17,,Credit Operations Executive,Weekday AI,"Hyderabad, TS, India",ats:Workable,,,,,https://apply.workable.com/j/AB98D012E1,2026-12-29,c9bf4293625ccffb
+17,,Junior UI/UX Designer,Weekday AI,"Remote, India",ats:Workable,,,,,https://apply.workable.com/j/DF8D31E88E,2026-12-29,549d6b0b3d06bd01
+17,,Title Express -OTP,copart,IN Salarpuria Sattva Argus - Hyderabad,ats:Workday,,,,,https://copart.wd12.myworkdayjobs.com/copart/job/IN-Salarpuria-Sattva-Argus---Hyderabad/Title-Express--OTP_JR106932,2026-12-29,914d3151cf82ad99
+16,,Product Analyst - II,Lokal App,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/CD0EE1FF64,2026-12-29,7a2d153ad79c3109
+16,,Growth Marketing Specialist,nexla,"Bengaluru, Karnataka, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/nexla/jobs/4767161005,2026-12-29,249a3279dc006cbf
+16,,Projects - strategic capital projects,piramalpharma,"Mumbai, MH",ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Mumbai-MH/Projects---strategic-capital-projects_R00002876,2026-12-29,45fb36e04899b188
+16,,Safety & PV Specialist I -Japanese Language expert,syneoshealth,IND-Gurugram,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Gurugram/Safety---PV-Specialist-I_25104761,2026-12-29,d3e903c6b89bda3d
+16,,Talent Acquisition Specialist,Teltonika,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/739E73C187,2026-12-29,fff765a6fab3a63e
+16,,Health Coach - Hindi,twinhealth,Delhi,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/twinhealth/jobs/6115217004,2026-12-29,10f49445de8db3d8
+16,,Project Accounting Admin Asst ,woolpert,"Bangalore, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/woolpert/jobs/4557643009,2026-12-29,aa1241750330bb10
+15,,Financial Controller,Envalior,"Pune, MH, India",ats:Workable,,,,,https://apply.workable.com/j/9A2B8234C0,2026-12-29,84409e497690126e
+15,,Account Executive,onetrust,"Bengaluru, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/onetrust/jobs/8506993,2026-12-29,5badc15c1ecdffe3
+15,,Named Account Executive - Automotive Industry,salesforce,India - Mumbai,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Mumbai/Named-Account-Executive---Automotive-Industry_JR355536,2026-12-29,26f8e335d42827db
+15,,Named Account Executive - Public Sector,salesforce,India - Gurgaon,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339,2026-12-29,0f7cf90a04f82fdd
+15,,Safety & PV Specialist II - Literature Case Processing,syneoshealth,IND-Gurugram,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Gurugram/Safety---PV-Specialist-II---Literature-Case-Processing_25113146,2026-12-29,e7678bde35c24528
+15,,Health Coach - Marathi,twinhealth,Mumbai,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/twinhealth/jobs/6148062004,2026-12-29,3a2c89422e2eee65
+15,,B2B Marketing,Weekday AI,"Mumbai, MH, India",ats:Workable,,,,,https://apply.workable.com/j/92E006AA0D,2026-12-29,3f5ddf1f9211b026
+15,,Implementation Consultant,zenoti,"Hyderabad, Telangana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/zenoti/jobs/7495572003,2026-12-29,101b95f04f129ccb
+14,,Recruiting Coordinator,launchdarkly,Hybrid - Bangalore,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/launchdarkly/jobs/8237456003,2026-12-29,4aac4471717ada57
+14,,"Account Executive, Strategic",onetrust,"Bengaluru, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/onetrust/jobs/8506987,2026-12-29,3f51a7065596b4a7
+14,,Strategic Account Executive,saviynt,Delhi,ats:Lever,,,,,https://jobs.lever.co/saviynt/1b00b186-ed10-4cf0-86af-a3adf6fb41da,2026-12-29,79dad69aee6c7af8
+14,,CRES Coordinator,syneoshealth,IND-Hyderabad,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad/CRES-Coordinator_25113780,2026-12-29,35705b870e398bc4
+14,,HR Analytics & Visualization Specialist,syneoshealth,IND-Hyderabad-Hybrid,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad-Hybrid/HR-Analytics---Visualization-Specialist_25110025,2026-12-29,ac1fa6e84a2275e5
+14,,"Specialist, Expense Operations",tripactions,"Delhi, IN",ats:Greenhouse,,,,,https://navan.com/careers/openings?gh_jid=8465525,2026-12-29,a6db71917ce3d1ba
+14,,Consultant - Genesys,ttecdigital,Hyderabad,ats:Lever,,,,,https://jobs.lever.co/ttecdigital/4a47f8a6-4667-4541-b8bf-5335f13f8b51,2026-12-29,daa2b056785e5d90
+14,,Accounts Executive,Weekday AI,"Delhi, DL, India",ats:Workable,,,,,https://apply.workable.com/j/3C175C6BF4,2026-12-29,777e8b003cf25877
+14,,Semantic Modeler,Weekday AI,"Mumbai, MH, India",ats:Workable,,,,,https://apply.workable.com/j/B6B8DA0A14,2026-12-29,051969f24cdb4be2
+14,,DB Administrator,copart,IN Hyderabad,ats:Workday,,,,,https://copart.wd12.myworkdayjobs.com/copart/job/IN-Hyderabad/DB-Administrator_JR106785-1,2026-12-29,6769641c1845a165
+13,,"Supvr, Facilities and Operations",globalhealthcareexchangeinc,"Hyderabad, Telangana, India",ats:Greenhouse,,,,,https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4764844005,2026-12-29,ae42a48d11641b1c
+13,,Security Controls (Segregation of duties / SOD) - Risk Management,jadeglobal,"Pune, Maharashtra",ats:Workday,,,,,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Security-Controls--Segregation-of-duties---SOD----Risk-Management_R-106809,2026-12-29,c89d34de6d56b66e
+13,,Office Administrator ,jord,"Chennai, Tamil Nadu",ats:BambooHR,,,,,https://jord.bamboohr.com/careers/454,2026-12-29,85607bc07f366c77
+13,,Consultant Employee Engagement & Culture,piramalpharma,"Mumbai, MH",ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Mumbai-MH/Contract---Engagement---Culture_R00003645,2026-12-29,5cbc4128450ea4ff
+13,,Executive - Production,piramalpharma,India,ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/India/Executive---Production_9756,2026-12-29,19c0f9bb60ec9b09
+13,,Executive-QC,piramalpharma,Navi Mumbai,ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Navi-Mumbai/Executive-QC_9846,2026-12-29,d69193d8a87195a9
+13,,Research Scientist,piramalpharma,Navi Mumbai,ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Navi-Mumbai/Research-Scientist_8460,2026-12-29,e55f43366ed1a9ad
+13,,Trainee,piramalpharma,Navi Mumbai,ats:Workday,,,,,https://piramalpharma.wd102.myworkdayjobs.com/piramal_external_careers/job/Navi-Mumbai/Trainee_8456,2026-12-29,1306175dfe96ab46
+13,,HR Business Partner,axicorpfinancialservicesptyltd,India,ats:Greenhouse,,,,,https://job-boards.greenhouse.io/axicorpfinancialservicesptyltd/jobs/5330689007,2026-12-29,1a3d6005cc6adf62
+13,,Named Account Executive - Healthcare & Realestate,salesforce,India - Mumbai,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842,2026-12-29,280ff562470b8758
+13,,Named Account Executive - Realestate & Healthcare,salesforce,India - Gurgaon,ats:Workday,,,,,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Gurgaon/Named-Account-Executive---Realestate---Healthcare_JR371841-1,2026-12-29,c926fa072522b5c8
+13,,HR advisor I,syneoshealth,IND-Hyderabad,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad/HR-advisor-I_25111114,2026-12-29,4202ce271f9950af
+13,,HR Analyst II,syneoshealth,IND-Hyderabad,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad/HR-Analyst-II_25102410-1,2026-12-29,d7e5a50f8a7aedd9
+13,,Safety Physician,syneoshealth,IND-Hyderabad,ats:Workday,,,,,https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad/Safety-Physician_25103796,2026-12-29,3a6b0e74be98a559
+13,,Executive Assistant,taboola,"Gurugram, India",ats:Greenhouse,,,,,https://www.taboola.com/careers/job/8508744?gh_jid=8508744,2026-12-29,433634e9a3bec560
+13,,3D Design Events / exhibition,Weekday AI,"Delhi, DL, India",ats:Workable,,,,,https://apply.workable.com/j/D9A899A3D9,2026-12-29,37c0f71633164450
+13,,Container Security Remediation Officer,Weekday AI,"Chennai, TN, India",ats:Workable,,,,,https://apply.workable.com/j/C42F04B56D,2026-12-29,0f500fd41958ece2
+13,,Field Operations Executive,Weekday AI,"Visakhapatnam, AP, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/4B0AF2560A,2026-12-29,de310446e015156a
+13,,Performance Marketing,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,,https://apply.workable.com/j/3A25FD0B2D,2026-12-29,de4a3e689575d1fe
+13,,Power Management Firmware Applications Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,Embedded C,https://apply.workable.com/j/E9E50D6DCA,2026-12-29,452d38f45cb9ea09
+13,,Regional Human Resource,Weekday AI,"Indore, MP, India",ats:Workable,,,,,https://apply.workable.com/j/645734885A,2026-12-29,74837a4e3ca47d1e
+13,,Team Leader,Weekday AI,"Gurugram, HR, India (+1 more)",ats:Workable,,,,,https://apply.workable.com/j/00FBCF96E2,2026-12-29,920af679ab0b5dc1
+13,,X-Ray Technician,Weekday AI,"Panaji, GA, India",ats:Workable,,,,,https://apply.workable.com/j/8D435282D6,2026-12-29,081794e4a3b2f48d
+13,,Bakery Clerk,brookshires,"Delhi,LA - 802 Broadway St",ats:Workday,,,,,https://brookshires.wd108.myworkdayjobs.com/bgc/job/DelhiLA---802-Broadway-St/Bakery-Clerk_JR857,2026-12-29,771348ea3d7fd902
+13,,Cashier,brookshires,"Delhi,LA - 802 Broadway St",ats:Workday,,,,,https://brookshires.wd108.myworkdayjobs.com/bgc/job/DelhiLA---802-Broadway-St/Cashier_JR855,2026-12-29,7c4e32900634967c
+13,,Courtesy Clerk,brookshires,"Delhi,LA - 802 Broadway St",ats:Workday,,,,,https://brookshires.wd108.myworkdayjobs.com/bgc/job/DelhiLA---802-Broadway-St/Courtesy-Clerk_JR1187,2026-12-29,c737cd4119147005
+13,,Grocery Stocker,brookshires,"Delhi,LA - 802 Broadway St",ats:Workday,,,,,https://brookshires.wd108.myworkdayjobs.com/bgc/job/DelhiLA---802-Broadway-St/Grocery-Stocker_JR863,2026-12-29,b7bd37f13df4149c
+13,,Market Clerk,brookshires,"Delhi,LA - 802 Broadway St",ats:Workday,,,,,https://brookshires.wd108.myworkdayjobs.com/bgc/job/DelhiLA---802-Broadway-St/Market-Clerk_JR861,2026-12-29,d9271d275a63df72
+13,,Video Analyst,copart,IN Salarpuria Sattva Argus - Hyderabad,ats:Workday,,,,,https://copart.wd12.myworkdayjobs.com/copart/job/IN-Salarpuria-Sattva-Argus---Hyderabad/Video-Analyst_JR110513,2026-12-29,840dcde7cef2c9e7
+13,,IT  Monitoring  Administrator,cubic,"Hyderabad, Telangana",ats:Workday,,,,,https://cubic.wd1.myworkdayjobs.com/cubic_global_careers/job/Hyderabad-Telangana/IT--Monitoring--Administrator_REQ_49830,2026-12-29,916a6fc34eae49d6
+11,,Firmware Verification Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,Embedded C,https://apply.workable.com/j/BE79CDD114,2026-12-29,dcc4a48c2131934d
+9,,Salesforce SOX Analyst,jadeglobal,"Bengaluru, Karnataka",ats:Workday,,,,Salesforce,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/Salesforce-SOX-Analyst_R-106928,2026-12-29,4124069f2b77c916
+8,,Android Camera Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,Android/iOS,https://apply.workable.com/j/2C17581C83,2026-12-29,f17036456b24c6f6
+8,,BIOS Memory Firmware Engineer,Weekday AI,"Bengaluru, KA, India",ats:Workable,,,,Embedded C,https://apply.workable.com/j/1E502B3DCB,2026-12-29,9dd738d58f6b3e85
+7,,SAP MDM/MDG Consultant,jadeglobal,"Pune, Maharashtra",ats:Workday,,,,SAP,https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/SAP-MDM-MDG-Consultant_R-106864,2026-12-29,84277feaa23c446d
