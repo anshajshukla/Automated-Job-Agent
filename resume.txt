@@ -1,56 +1,57 @@
-Software Engineer in payments infrastructure (Java, Spring Boot, Kafka) who also builds LLM evaluation harnesses, RAG
-pipelines and MCP-based agentic tools, measuring results with rigorous evaluation.
+Software Engineer, Payments & Settlements (Java, Spring Boot, Kafka, Redis) who also builds LLM evaluation, RAG and
+MCP-based agentic tools.
 EXPERIENCE
-Cashfree Payments — Payment Infrastructure                                                                     Bengaluru, India
-Software Engineer                                                                                            Jul 2026 – Present
-• Develop and run Java microservices in production with Spring Boot, Kafka and Redis for payment infrastructure.
-• Diagnosed a high-frequency JPMS reflection-access failure in the refund service's masking logger, tracing it to missing
-JVM --add-opens flags.
-• Designed an automated pipeline-failure summarization tool for Slack, and build internal AI agents that automate routine
-team workflows.
-Software Engineer Intern                                                                                   Jan 2026 – Jun 2026
-• Built dynamic payment routing across UPI, cards, netbanking and wallets with real-time gateway selection and fallback,
-raising transaction success rate by 6% during peak load.
-• Cut the vulnerability surface of production dependencies by 40% through automated CVE scanning, targeted patching and
-security policy enforcement.
-Outlier (Scale AI) — AI Training and Model Evaluation Associate (Remote)                                 Dec 2024 – Dec 2025
-• Evaluated 1,000+ LLM responses for frontier-model training across adversarial testing, hallucination detection and
-multi-step reasoning, with rubric-based written feedback.
-• Designed prompt-level test methods and feedback workflows reused across 5+ client AI projects.
+Cashfree Payments — Bengaluru, India
+Software Engineer, Payments & Settlements                                                              Jul 2026 – Present
+• Co-built SpotFixSlack, an automated CI test-failure root-cause analysis tool that uses LLMs to turn failing pipeline
+logs into concise root-cause summaries posted to Slack, cutting manual triage.
+• Build AI agents and internal tools on LLM APIs that automate the team's repetitive engineering workflows.
+• Build and maintain Java / Spring Boot microservices with Kafka and Redis on high-volume payment and settlement
+systems; diagnosed production incidents from service logs.
+Software Engineering Intern                                                                            Jan 2026 – Jun 2026
+• Shipped features in payments and settlements microservices (Java, Spring Boot, Kafka, Redis); remediated security
+vulnerabilities (CVEs); converted to full-time.
+Outlier / Scale AI (Remote) — AI Engineering & LLM Evaluation                                          Jan 2025 – Dec 2025
+• Evaluated LLM outputs with structured rubrics and adversarial test cases; built evaluation cases for RAG pipelines and
+agentic / MCP tool-calling frameworks covering retrieval quality and multi-step reliability.
 PROJECTS
-Delhi Electricity Demand Forecasting — Live demo · GitHub                                                          2025 – 2026
-Python, LightGBM, TensorFlow (LSTM/GRU), Streamlit, GitHub Actions, Docker, pytest
-• Built a day-ahead demand forecaster on real Grid-India and Open-Meteo data: 2.45% MAPE on a held-out 2026 test (273
-days) vs 4.55% for a naive baseline; beat the baseline in 11/11 yearly walk-forward tests (2016–2026).
-• Benchmarked 15+ model families including LSTM, GRU, CNN-LSTM and Transformers; traced their apparent gains to
-data leakage and rebuilt the pipeline with leak tests in CI.
-• Deployed a live 7-day forecast dashboard with daily retraining and calibrated intervals (95% interval covered 94.1% of
-2026 days).
-SHL Assessment Recommender — RAG Pipeline — GitHub                                                      Sep 2025 – Oct 2025
-Python, LangGraph, FAISS, BM25, Gemini, FastAPI, Docker
-• Built a LangGraph pipeline matching job descriptions to 506 assessments via query enhancement, hybrid FAISS + BM25
-retrieval, confidence-based retry and LLM reranking.
-• Wrote a stage-wise evaluation harness; LLM reranking of a 30-item shortlist lifted Recall@10 from 0.23 to 0.48. Served
-via FastAPI with degraded-mode fallbacks when model calls fail.
-AI Test Lab — MCP-Driven LLM Test Generation — GitHub
-Python, MCP, FastAPI, pytest, GitHub Actions, Hugging Face Inference (Qwen3-Coder)
-• Built a harness that has an LLM write pytest suites from a payments API spec, then runs, repairs and prunes them, scoring
-each suite by false alarms, coverage and 16 seeded bugs.
-• LLM suite caught 11/16 bugs vs 3/16 for the human baseline, with 0 false alarms; a weak-assertion check stopped the
-repair loop "cheating" and lifted detection from 8/16 to 11/16.
-• Exposed the harness as an MCP server so Claude Code or any MCP client can act as the test-writing agent, with an
-import allow-list for generated code and CI on every push.
+Delhi Electricity Demand Forecasting — Python, LightGBM, pandas, pytest, Streamlit, GitHub Actions
+• Built a day-ahead forecasting model on real Grid-India and weather data, framed to feed capacity-planning decisions:
+2.45% MAPE on a 273-day 2026 holdout vs 4.55% for a naive baseline.
+• Designed a walk-forward evaluation harness: beat the baseline in 11/11 yearly backtests (2016–2026, median 2.48% MAPE);
+empirical 95% prediction intervals covered 94.1% of days.
+• Ran ablations: a linear model on the same features scored 2.61% (skill comes from features); a training-window study
+showed gains stop at 5 years.
+• Wrote leak tests for look-ahead features and a bias correction (−0.94% → −0.41%); deployed a live dashboard with daily
+automated runs.
+AI Test Lab: Agentic Coding with MCP — Python, FastAPI, pytest, MCP, Qwen3-Coder, Gemini
+• Built an agentic coding system: an MCP server and LLM harness in which an agent writes pytest suites for a payments API
+from the spec alone, then runs, repairs (from real failures) and prunes them.
+• Built a counterfactual evaluation with 16 seeded business-rule bugs: the AI suite caught 11/16 (69%) vs 3/16 (19%) for
+the human baseline, with 0 false alarms and branch coverage up from 50% to 67%.
+• Added guardrails (code safety checks, import allowlist) and weak-assertion detection, which lifted bug detection from
+8/16 to 11/16.
+SHL Assessment Recommender (RAG) — Python, LangGraph, FAISS, BM25, Gemini, FastAPI
+• Built a LangGraph retrieval workflow over 506 assessments with hybrid FAISS + BM25 retrieval, confidence-based fallback
+and LLM re-ranking, served via a FastAPI REST API.
+• Ran stage-by-stage ablations on labelled queries: hybrid retrieval nearly doubled Recall@10 over BM25 (0.28 vs 0.15);
+full workflow reached Recall@10 0.48 / MAP@10 0.30.
 TECHNICAL SKILLS
-Languages: Java, Python, SQL, C++
-Backend: Spring Boot, FastAPI, REST APIs, Microservices, Kafka, Redis, MySQL, PostgreSQL
-AI / LLM: RAG, LangGraph, LangChain, FAISS, Embeddings & Reranking, LLM Evaluation, MCP, Hugging Face
-ML: LightGBM, scikit-learn, TensorFlow, Pandas, NumPy, Time-series Validation
-DevOps: Docker, GitHub Actions, CI/CD, AWS (EC2, S3), Linux, Git
-ACHIEVEMENTS
-• Finalist, Smart India Hackathon 2024 (top 30 of 600+ teams) · Guinness World Record, Microsoft AI Fest 2025
-• Regional Mathematical Olympiad, top 0.03% in Uttar Pradesh · 1,000+ competitive programming problems solved
+Languages: Python, SQL, Java
+ML & Statistics: LightGBM, pandas, Time-series Forecasting, Feature Engineering, Walk-forward Backtesting, Ablation
+Studies, Prediction Intervals, Experimental Design, Retrieval Metrics (Recall@K, MAP@K)
+GenAI & Agents: Agentic Coding, MCP, LangGraph, AI Agents, Tool Calling, RAG, FAISS + BM25, Prompt & Context Engineering,
+Structured Outputs, LLM Evaluation, Gemini / OpenAI / Anthropic / HF APIs
+Backend & Production: Spring Boot, Microservices, Kafka, Redis, REST APIs, Slack Integrations, Production Log Analysis &
+Root-Cause Analysis, CVE Remediation
+Engineering & MLOps: Docker, GitHub Actions (CI/CD), pytest, Git, FastAPI, Streamlit
 EDUCATION
-Lovely Professional University, Punjab — B.Tech, Computer Science & Engineering                      CGPA 8.67 · 2022 – 2026
-Class XII                                                                                                             96.4%
-Class X                                                                                                                 92%
-
+Lovely Professional University, Punjab — B.Tech, Computer Science & Engineering                 CGPA 8.67 · 2022 – 2026
+Class XII 96.4% · Class X 92%
+CERTIFICATIONS
+NPTEL: Introduction to Machine Learning, IIT Kharagpur, Elite + Silver (77%), 2024
+NPTEL: Introduction to Probability Theory and Statistics, IIT Madras, Elite (68%), 2023
+NPTEL: Cloud Computing & Infrastructure, IIT Kharagpur, Elite, 2024
+ACHIEVEMENTS
+• Guinness World Record: part of the record-setting achievement at Microsoft AI Fest, a large-scale AI skilling event.
+• Smart India Hackathon 2024, National Finalist: built a working prototype in the 36-hour national finale.

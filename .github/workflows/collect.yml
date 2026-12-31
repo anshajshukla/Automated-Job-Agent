@@ -12,12 +12,11 @@ on:
         options: [full, jobspy-only, recheck, assist]
 permissions:
   contents: write                     # commit data/seen.txt + data/all_jobs_latest.csv
-  models: read                        # GitHub Models (free) writes the application packs
 concurrency: collect-jobs
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,12 +40,14 @@ jobs:
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
       - name: Application packs, follow-ups, interview prep (prepares only; never applies)
+        id: assist
         run: python assist.py
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional; without it GitHub Models is used
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional; used instead of Groq when set
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       - name: Save seen jobs + full list
+        if: success() || steps.assist.conclusion == 'failure'   # a failed pack step must not lose collected jobs
         run: |
           git config user.name "job-collector-bot"
           git config user.email "actions@users.noreply.github.com"
